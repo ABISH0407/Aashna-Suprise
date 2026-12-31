@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -55,7 +54,7 @@ h1,h2,h3,p{margin-top:0}
 .topbar.show{display:flex}
 .brand{font-family:'Dancing Script',cursive;font-size:21px;color:#ffc1dc}
 .progress{height:3px;width:100%;position:absolute;left:0;bottom:-1px;background:rgba(255,255,255,.08)}
-.progress-fill{height:100%;width:9.09%;background:linear-gradient(90deg,#ff91bf,#91baff);transition:width .6s ease}
+.progress-fill{height:100%;width:10%;background:linear-gradient(90deg,#ff91bf,#91baff);transition:width .6s ease}
 .page{display:none;width:min(100%,850px);margin:auto;padding:90px 17px 140px;text-align:center;animation:screenIn .8s ease both}
 .page.active{display:block}
 .page-heading{font-family:'Dancing Script',cursive;font-size:clamp(39px,8vw,57px);color:#ffc2dc;margin:0 0 9px;line-height:1.15}
@@ -108,16 +107,6 @@ h1,h2,h3,p{margin-top:0}
 .forward-emoji{font-size:24px;line-height:1;flex-shrink:0;margin-top:2px}
 .forward-item h3{font-family:'Playfair Display',serif;font-size:14px;color:#ffe1ef;margin:0 0 5px}
 .forward-item p{font-size:11.5px;color:#d6c4dc;line-height:1.7;margin:0}
-.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:780px;margin:28px auto}
-.photo-card{padding:10px;transition:.35s;text-align:center}
-.photo-card:hover{transform:translateY(-6px) rotate(.5deg);border-color:rgba(255,175,215,.55)}
-.photo-frame{position:relative;width:100%;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:linear-gradient(145deg,rgba(255,143,189,.15),rgba(145,186,255,.12));border:1px dashed rgba(255,190,220,.32);display:flex;align-items:center;justify-content:center}
-.photo-frame img{position:relative;z-index:2;width:100%;height:100%;object-fit:cover;display:none}
-.photo-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;color:#e4d0e6;font-size:11px;line-height:1.6}
-.photo-placeholder span{font-size:28px;margin-bottom:8px;opacity:.9}
-.photo-placeholder code{margin-top:6px;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.08);color:#ffc3df;font-size:10px}
-.photo-caption{margin:10px 4px 4px;font-family:'Dancing Script',cursive;font-size:20px;color:#ffc4df}
-.photo-sub{margin:0 4px 4px;font-size:10.5px;color:#c8b6d0}
 .heart-promise-box{max-width:650px;margin:25px auto;padding:32px 24px;line-height:2;font-size:13.5px;color:#f2deeb}
 .heart-promise-list{text-align:left;margin:18px 0;padding:0;list-style:none}
 .heart-promise-list li{padding:10px 14px;margin-bottom:10px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,180,215,.14);font-size:12.5px;line-height:1.8}
@@ -151,13 +140,13 @@ h1,h2,h3,p{margin-top:0}
 .music-hint{color:#a995b5;font-size:9px;text-align:center;margin:8px 0 0}
 #youtubePlayer{position:fixed;width:200px;height:200px;left:-10000px;top:-10000px;opacity:0;pointer-events:none;overflow:hidden}
 #youtubePlayer iframe{width:200px;height:200px;border:0}
-@media(max-width:720px){.universe-grid,.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.universe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:500px){
 .screen{padding:25px 13px 80px}
 .countdown-wrap{padding:26px 13px}
 .timer{gap:5px}
 .time-box{padding:12px 3px}
-.reason-grid,.wish-list,.forward-list,.universe-grid,.gallery-grid{gap:8px}
+.reason-grid,.wish-list,.forward-list,.universe-grid{gap:8px}
 .forward-list,.universe-grid{grid-template-columns:1fr}
 .reason-card{min-height:145px;padding:13px 8px}
 .wish{padding:15px 9px}
@@ -303,7 +292,7 @@ h1,h2,h3,p{margin-top:0}
 </div>
 <p class="page-intro">And honestly, these are only a few of the moments I want to keep forever. ❤️</p>
 <div class="nav-area"><button class="nav-btn" onclick="goPage(2)">Next: Why You Matter 💗 →</button></div>
-<div class="page-count">PAGE 1 / 11</div>
+<div class="page-count">PAGE 1 / 10</div>
 </section>
 
 <!-- PAGE 2 -->
@@ -325,7 +314,7 @@ h1,h2,h3,p{margin-top:0}
 </div>
 <p class="page-intro">And these are just ten reasons. There are so many more I could never fit into one page. ❤️</p>
 <div class="nav-area"><button class="nav-btn" onclick="goPage(1)">← Back</button><button class="nav-btn" onclick="goPage(3)">Open my letter 💌 →</button></div>
-<div class="page-count">PAGE 2 / 11</div>
+<div class="page-count">PAGE 2 / 10</div>
 </section>
 
 <!-- PAGE 3 -->
@@ -341,7 +330,7 @@ h1,h2,h3,p{margin-top:0}
 <div class="letter-content" id="letterContent"></div>
 </div>
 <div class="nav-area"><button class="nav-btn" onclick="goPage(2)">← Back</button><button class="nav-btn" onclick="goPage(4)">Next page →</button></div>
-<div class="page-count">PAGE 3 / 11</div>
+<div class="page-count">PAGE 3 / 10</div>
 </section>
 
 <!-- PAGE 4 -->
@@ -358,7 +347,7 @@ h1,h2,h3,p{margin-top:0}
 <div class="script" style="font-size:32px;margin-top:22px">Keep smiling, Kajukatli. ❤️</div>
 </div>
 <div class="nav-area"><button class="nav-btn" onclick="goPage(3)">← Back</button><button class="nav-btn" onclick="goPage(5)">Next page →</button></div>
-<div class="page-count">PAGE 4 / 11</div>
+<div class="page-count">PAGE 4 / 10</div>
 </section>
 
 <!-- PAGE 5 -->
@@ -377,7 +366,7 @@ h1,h2,h3,p{margin-top:0}
 <div class="script" style="font-size:30px;margin-top:23px">Future Doctor Aashna 🩺</div>
 </div>
 <div class="nav-area"><button class="nav-btn" onclick="goPage(4)">← Back</button><button class="nav-btn" onclick="goPage(6)">Next page →</button></div>
-<div class="page-count">PAGE 5 / 11</div>
+<div class="page-count">PAGE 5 / 10</div>
 </section>
 
 <!-- PAGE 6 -->
@@ -400,7 +389,7 @@ h1,h2,h3,p{margin-top:0}
 <p>❤️ I promise to keep choosing you, respecting you, and making more memories worth keeping.</p>
 </div>
 <div class="nav-area"><button class="nav-btn" onclick="goPage(5)">← Back</button><button class="nav-btn" onclick="goPage(7)">Next: Our Little Universe 🌌 →</button></div>
-<div class="page-count">PAGE 6 / 11</div>
+<div class="page-count">PAGE 6 / 10</div>
 </section>
 
 <!-- PAGE 7 -->
@@ -421,7 +410,7 @@ h1,h2,h3,p{margin-top:0}
 <p style="margin:0;color:#d9c8e0;font-size:12.5px">Thank you for making 2026 feel warmer just by being in it, Sanuhh. ✨</p>
 </div>
 <div class="nav-area"><button class="nav-btn" onclick="goPage(6)">← Back</button><button class="nav-btn" onclick="goPage(8)">Next: What I Look Forward To 💕 →</button></div>
-<div class="page-count">PAGE 7 / 11</div>
+<div class="page-count">PAGE 7 / 10</div>
 </section>
 
 <!-- PAGE 8 -->
@@ -437,72 +426,12 @@ h1,h2,h3,p{margin-top:0}
 <div class="forward-item glass"><span class="forward-emoji">🩺</span><div><h3>Watching You Succeed</h3><p>Seeing you crack CEE and step closer to wearing that white coat with so much pride.</p></div></div>
 <div class="forward-item glass"><span class="forward-emoji">🌙</span><div><h3>Everyday Check-Ins</h3><p>All the simple "good morning", "how was your day?", and "call me when you're free" moments that mean the most.</p></div></div>
 </div>
-<div class="nav-area"><button class="nav-btn" onclick="goPage(7)">← Back</button><button class="nav-btn" onclick="goPage(9)">Next: Our Photo Gallery 📸 →</button></div>
-<div class="page-count">PAGE 8 / 11</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(7)">← Back</button><button class="nav-btn" onclick="goPage(9)">Next: A Promise From My Heart 💞 →</button></div>
+<div class="page-count">PAGE 8 / 10</div>
 </section>
 
-<!-- PAGE 9: FIVE PHOTO SLOTS -->
+<!-- PAGE 9 -->
 <section class="page" id="page9">
-<div class="eyebrow">Snapshots worth keeping forever</div>
-<h1 class="page-heading">Our Photo Gallery 📸</h1>
-<p class="page-intro">A little corner saved just for our favourite photos, Sanuhh. Add your five pictures inside the <code>photos/</code> folder using the filenames shown below.</p>
-
-<div class="gallery-grid">
-
-<figure class="photo-card glass" style="margin:0">
-<div class="photo-frame">
-<div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo1.jpg</code></div>
-<img src="photos/photo1.jpg" alt="Memory 1" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'">
-</div>
-<figcaption class="photo-caption">Memory 01</figcaption>
-<p class="photo-sub">photos/photo1.jpg</p>
-</figure>
-
-<figure class="photo-card glass" style="margin:0">
-<div class="photo-frame">
-<div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo2.jpg</code></div>
-<img src="photos/photo2.jpg" alt="Memory 2" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'">
-</div>
-<figcaption class="photo-caption">Memory 02</figcaption>
-<p class="photo-sub">photos/photo2.jpg</p>
-</figure>
-
-<figure class="photo-card glass" style="margin:0">
-<div class="photo-frame">
-<div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo3.jpg</code></div>
-<img src="photos/photo3.jpg" alt="Memory 3" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'">
-</div>
-<figcaption class="photo-caption">Memory 03</figcaption>
-<p class="photo-sub">photos/photo3.jpg</p>
-</figure>
-
-<figure class="photo-card glass" style="margin:0">
-<div class="photo-frame">
-<div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo4.jpg</code></div>
-<img src="photos/photo4.jpg" alt="Memory 4" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'">
-</div>
-<figcaption class="photo-caption">Memory 04</figcaption>
-<p class="photo-sub">photos/photo4.jpg</p>
-</figure>
-
-<figure class="photo-card glass" style="margin:0">
-<div class="photo-frame">
-<div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo5.jpg</code></div>
-<img src="photos/photo5.jpg" alt="Memory 5" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'">
-</div>
-<figcaption class="photo-caption">Memory 05</figcaption>
-<p class="photo-sub">photos/photo5.jpg</p>
-</figure>
-
-</div>
-
-<p class="page-intro" style="margin-top:8px">Every picture we add here is another reason to smile when we look back at 2026 and 2027. ❤️</p>
-<div class="nav-area"><button class="nav-btn" onclick="goPage(8)">← Back</button><button class="nav-btn" onclick="goPage(10)">Next: A Promise From My Heart 💞 →</button></div>
-<div class="page-count">PAGE 9 / 11</div>
-</section>
-
-<!-- PAGE 10 -->
-<section class="page" id="page10">
 <div class="eyebrow">Before we step into the final page</div>
 <h1 class="page-heading">A Promise From My Heart 💞</h1>
 <p class="page-intro">Not big dramatic promises — just real, honest ones I want to keep for you every single day.</p>
@@ -517,12 +446,12 @@ h1,h2,h3,p{margin-top:0}
 </ul>
 <div class="script" style="font-size:29px;margin-top:16px">With all my heart. ❤️</div>
 </div>
-<div class="nav-area"><button class="nav-btn" onclick="goPage(9)">← Back</button><button class="nav-btn" onclick="goPage(11)">Next: Final Gift 🎁 →</button></div>
-<div class="page-count">PAGE 10 / 11</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(8)">← Back</button><button class="nav-btn" onclick="goPage(10)">Next: Final Gift 🎁 →</button></div>
+<div class="page-count">PAGE 9 / 10</div>
 </section>
 
-<!-- PAGE 11 -->
-<section class="page" id="page11">
+<!-- PAGE 10 -->
+<section class="page" id="page10">
 <div class="eyebrow">One last surprise</div>
 <h1 class="page-heading">Final Gift 🎁</h1>
 <p class="page-intro">You made it all the way to the end, Pukuuu. Tap below to open your final surprise. ✨</p>
@@ -558,14 +487,14 @@ h1,h2,h3,p{margin-top:0}
 </div>
 </div>
 </div>
-<div class="nav-area"><button class="nav-btn" onclick="goPage(10)">← Back</button><button class="nav-btn" onclick="launchFireworks()">Launch Fireworks 🎆</button></div>
-<div class="page-count">PAGE 11 / 11</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(9)">← Back</button><button class="nav-btn" onclick="launchFireworks()">Launch Fireworks 🎆</button></div>
+<div class="page-count">PAGE 10 / 10</div>
 </section>
 
 </main>
 
 <script>
-const TOTAL_PAGES = 11;
+const TOTAL_PAGES = 10;
 const TARGET_DATE = new Date('2027-01-01T00:00:00+05:45').getTime();
 
 const LETTER_TEXT = `My dearest Sanuhh,
