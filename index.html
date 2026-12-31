@@ -688,6 +688,51 @@ h1,h2,h3,p { margin-top:0; }
   font-size:15px;
 }
 
+/* YOUTUBE MUSIC PLAYER */
+
+.music-dock {
+  position:fixed;
+  right:12px;
+  bottom:12px;
+  z-index:15;
+  width:260px;
+  padding:10px;
+  border:1px solid rgba(255,180,215,.3);
+  border-radius:16px;
+  background:rgba(15,8,24,.94);
+  box-shadow:0 8px 30px rgba(0,0,0,.4);
+  backdrop-filter:blur(15px);
+}
+
+.music-dock-title {
+  color:#ffc1dc;
+  font-family:'Playfair Display',serif;
+  font-size:12px;
+  margin:0 0 7px;
+  text-align:center;
+}
+
+.music-song-name {
+  color:#d8c5df;
+  font-size:10px;
+  text-align:center;
+  margin:0 0 8px;
+}
+
+#youtubePlayer {
+  width:100%;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border-radius:10px;
+}
+
+#youtubePlayer iframe {
+  width:100%;
+  height:100%;
+  border:0;
+  border-radius:10px;
+}
+
 @media(max-width:500px) {
   .screen { padding:25px 13px 80px; }
   .countdown-wrap { padding:26px 13px; }
@@ -698,6 +743,12 @@ h1,h2,h3,p { margin-top:0; }
   .wish-list { gap:8px; }
   .wish { padding:15px 9px; }
   .page { padding-top:82px; }
+  .music-dock {
+    width:205px;
+    right:8px;
+    bottom:8px;
+    padding:7px;
+  }
 }
 </style>
 </head>
@@ -705,6 +756,13 @@ h1,h2,h3,p { margin-top:0; }
 <body>
 
 <div id="particles"></div>
+
+<!-- BACKGROUND MUSIC PLAYER -->
+<div class="music-dock">
+  <div class="music-dock-title">🎵 Our Little Playlist 🌸</div>
+  <p class="music-song-name" id="musicSongName">Perfect — Ed Sheeran</p>
+  <div id="youtubePlayer"></div>
+</div>
 
 <!-- OPENING LILY -->
 <div class="intro-screen" id="intro">
@@ -729,16 +787,14 @@ h1,h2,h3,p { margin-top:0; }
       <path d="M150 165 C145 210 150 235 142 275" stroke="#6caa83" stroke-width="5" fill="none"/>
       <path d="M146 232 Q95 195 75 226 Q110 245 146 239" fill="#4c946d" opacity=".85"/>
       <path d="M147 252 Q195 210 226 235 Q190 263 147 260" fill="#438760" opacity=".85"/>
-
       <g filter="url(#lilyGlow)">
         <path class="lily-petal" d="M150 157 C115 117 78 65 112 30 C148 38 159 100 150 157Z" fill="url(#petalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
         <path class="lily-petal" d="M151 157 C170 100 204 49 235 68 C238 111 191 146 151 157Z" fill="url(#petalLight)" stroke="#ffd5e9" stroke-width="1.2"/>
         <path class="lily-petal" d="M150 158 C200 133 253 126 263 160 C235 191 187 177 150 158Z" fill="url(#petalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
         <path class="lily-petal" d="M150 158 C170 204 166 243 139 252 C109 222 126 182 150 158Z" fill="url(#petalLight)" stroke="#ffd5e9" stroke-width="1.2"/>
-        <path class="lily-petal" d="M149 158 C105 191 62 201 43 171 C57 133 111 139 149 158Z" fill="url(#petalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
+        <path class="lily-petal" d="M150 158 C105 191 62 201 43 171 C57 133 111 139 149 158Z" fill="url(#petalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
         <path class="lily-petal" d="M149 157 C107 119 104 76 130 60 C166 79 166 121 149 157Z" fill="url(#petalLight)" stroke="#ffd5e9" stroke-width="1.2"/>
       </g>
-
       <g stroke="#f6d17c" stroke-width="2" stroke-linecap="round">
         <path d="M150 157 Q136 113 122 103"/>
         <path d="M150 157 Q174 112 190 104"/>
@@ -755,7 +811,6 @@ h1,h2,h3,p { margin-top:0; }
       </g>
     </svg>
   </div>
-
   <h1 class="intro-title">Just for you, Pukuuu 🌸</h1>
   <p class="intro-sub">A little world made with lots of love.</p>
   <div class="intro-small">A LITTLE NEW YEAR MAGIC IS WAITING...</div>
@@ -766,7 +821,6 @@ h1,h2,h3,p { margin-top:0; }
   <div class="countdown-wrap">
     <div class="eyebrow">A little surprise for someone special</div>
     <h1 class="countdown-title">Just for Sanuhh 🌸</h1>
-
     <p class="countdown-line">Ready for a little New Year magic? ✨</p>
     <p class="countdown-line">Something special is waiting for you, Babe. ❤️</p>
     <p class="countdown-line">A new year, a new chapter, and more memories with you. 🌸</p>
@@ -942,7 +996,6 @@ h1,h2,h3,p { margin-top:0; }
     <h2 class="script" style="font-size:34px;margin-bottom:8px">For my Sanuhh</h2>
     <p style="font-size:12px;color:#cbb9d5">Open when you're ready, Pukuuu ❤️</p>
     <button class="main-btn" onclick="openLetter()" id="openLetterBtn">Open your letter 🌷</button>
-
     <div class="letter-content" id="letterContent"></div>
   </div>
 
@@ -1105,6 +1158,7 @@ h1,h2,h3,p { margin-top:0; }
 /* ---------------------------------
    BACKGROUND PARTICLES
 --------------------------------- */
+
 const particleLayer = document.getElementById('particles');
 
 for (let i = 0; i < 65; i++) {
@@ -1133,6 +1187,7 @@ setInterval(createPetal, 850);
 /* ---------------------------------
    INTRO -> COUNTDOWN
 --------------------------------- */
+
 setTimeout(() => {
   document.getElementById('intro').classList.add('hide');
 }, 4800);
@@ -1141,6 +1196,7 @@ setTimeout(() => {
    NEPAL MIDNIGHT COUNTDOWN
    UTC+05:45
 --------------------------------- */
+
 const targetDate = new Date('2027-01-01T00:00:00+05:45').getTime();
 
 let journeyStarted = false;
@@ -1176,6 +1232,7 @@ setInterval(updateCountdown, 1000);
 /* ---------------------------------
    PAGE NAVIGATION
 --------------------------------- */
+
 let currentPage = 1;
 
 function goPage(number) {
@@ -1210,6 +1267,7 @@ function closeNewYear() {
 /* ---------------------------------
    FIREWORKS
 --------------------------------- */
+
 function launchFireworks() {
   const symbols = ['✨','🎆','💗','🌸','⭐','💕'];
 
@@ -1231,6 +1289,7 @@ function launchFireworks() {
 /* ---------------------------------
    LETTER TYPEWRITER
 --------------------------------- */
+
 const letterText = `Hey Sanuhh,
 
 I don't even know where to begin because there are so many little things I want to tell you.
@@ -1284,6 +1343,7 @@ function openLetter() {
 /* ---------------------------------
    FINAL GIFT
 --------------------------------- */
+
 function openFinalGift() {
   document.getElementById('finalGift').classList.add('show');
   document.getElementById('giftButton').textContent = 'Your gift is open ❤️';
@@ -1296,107 +1356,167 @@ function openFinalGift() {
 }
 
 /* ---------------------------------
-   ORIGINAL CINEMATIC-STYLE MUSIC
-   Generated with Web Audio API.
-   No copyrighted recording.
+   YOUTUBE MUSIC PLAYLIST
 --------------------------------- */
-let audioContext = null;
-let masterGain = null;
-let musicPlaying = false;
-let musicTimer = null;
-let musicStep = 0;
 
-const melody = [
-  [261.63,329.63,392.00,523.25],
-  [220.00,261.63,329.63,440.00],
-  [174.61,220.00,261.63,349.23],
-  [196.00,246.94,293.66,392.00]
+const playlistIds = [
+  '2Vv-BfVoq4g',
+  '5qIJ7tQ2QbM',
+  'nyKqttrmMS0'
 ];
 
-function playNote(frequency, start, duration, volume, type='sine') {
-  if (!audioContext || !masterGain) return;
+const playlistNames = [
+  'Perfect — Ed Sheeran',
+  'Kinna Sona — Sunil Kamath',
+  'Jaan Hai Meri — Armaan Malik'
+];
 
-  const osc = audioContext.createOscillator();
-  const gain = audioContext.createGain();
+let youtubePlayer = null;
+let youtubeReady = false;
+let musicPlaying = false;
+let musicRequested = false;
 
-  osc.type = type;
-  osc.frequency.setValueAtTime(frequency, start);
+function onYouTubeIframeAPIReady() {
 
-  gain.gain.setValueAtTime(0.0001, start);
-  gain.gain.exponentialRampToValueAtTime(volume, start + .18);
-  gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+  youtubePlayer = new YT.Player('youtubePlayer', {
+    width: '260',
+    height: '146',
 
-  osc.connect(gain);
-  gain.connect(masterGain);
+    videoId: playlistIds[0],
 
-  osc.start(start);
-  osc.stop(start + duration + .1);
-}
+    playerVars: {
+      autoplay: 0,
+      controls: 1,
+      playsinline: 1,
+      rel: 0,
+      modestbranding: 1
+    },
 
-function musicBar() {
-  if (!musicPlaying || !audioContext) return;
+    events: {
 
-  const chord = melody[musicStep % melody.length];
-  const now = audioContext.currentTime + .05;
+      onReady: function(event) {
 
-  // Soft cinematic chord
-  chord.forEach((note, i) => {
-    playNote(note, now + i * .035, 3.4, .035, 'sine');
-  });
+        youtubeReady = true;
 
-  // Gentle higher melody
-  const topNotes = [chord[3] * 2, chord[2] * 2, chord[1] * 2, chord[3] * 1.5];
-  playNote(topNotes[musicStep % 4], now + .6, 2.4, .018, 'triangle');
+        event.target.cuePlaylist({
+          playlist: playlistIds,
+          index: 0
+        });
 
-  musicStep++;
-}
+        updateMusicButtons();
 
-async function toggleMusic() {
-  try {
-    if (!audioContext) {
-      const AudioCtx = window.AudioContext || window.webkitAudioContext;
-      if (!AudioCtx) {
-        alert('Sorry, this browser does not support background music.');
-        return;
+        if (musicRequested) {
+          playPlaylist();
+        }
+      },
+
+      onStateChange: function(event) {
+
+        if (event.data === YT.PlayerState.PLAYING) {
+          musicPlaying = true;
+        }
+
+        if (
+          event.data === YT.PlayerState.PAUSED ||
+          event.data === YT.PlayerState.ENDED
+        ) {
+          musicPlaying = false;
+        }
+
+        updateCurrentSong();
+        updateMusicButtons();
+      },
+
+      onError: function(error) {
+        console.log('YouTube player error:', error.data);
       }
+    }
+  });
+}
 
-      audioContext = new AudioCtx();
-      masterGain = audioContext.createGain();
-      masterGain.gain.value = .7;
-      masterGain.connect(audioContext.destination);
+function playPlaylist() {
+
+  if (!youtubeReady || !youtubePlayer) return;
+
+  musicRequested = true;
+
+  youtubePlayer.playVideo();
+}
+
+function toggleMusic() {
+
+  if (!youtubeReady || !youtubePlayer) {
+
+    musicRequested = true;
+
+    const first = document.getElementById('musicButton');
+
+    if (first) {
+      first.textContent = '♫ Loading music...';
     }
 
-    if (musicPlaying) {
-      musicPlaying = false;
-      clearInterval(musicTimer);
-      masterGain.gain.setTargetAtTime(0, audioContext.currentTime, .15);
-    } else {
-      await audioContext.resume();
-      musicPlaying = true;
-      masterGain.gain.setTargetAtTime(.7, audioContext.currentTime, .3);
-      musicBar();
-      musicTimer = setInterval(musicBar, 3400);
-    }
+    return;
+  }
 
-    updateMusicButtons();
-  } catch (error) {
-    console.log('Audio could not start:', error);
+  if (musicPlaying) {
+
+    musicRequested = false;
+    youtubePlayer.pauseVideo();
+
+  } else {
+
+    playPlaylist();
+
+  }
+
+  updateMusicButtons();
+}
+
+function updateCurrentSong() {
+
+  if (!youtubeReady || !youtubePlayer) return;
+
+  const index = youtubePlayer.getPlaylistIndex();
+
+  const songName = document.getElementById('musicSongName');
+
+  if (
+    songName &&
+    index >= 0 &&
+    index < playlistNames.length
+  ) {
+    songName.textContent = playlistNames[index];
   }
 }
 
 function updateMusicButtons() {
-  const label = musicPlaying ? '♫ Music: ON' : '♫ Music: OFF · Tap to play';
 
   const first = document.getElementById('musicButton');
   const second = document.getElementById('musicButtonTop');
 
-  if (first) first.textContent = label;
-  if (second) second.textContent = musicPlaying ? '♫ Music ON' : '♫ Music OFF';
+  if (musicPlaying) {
+
+    if (first) first.textContent = '♫ Music: ON · Tap to pause';
+    if (second) second.textContent = '♫ Music ON';
+
+  } else {
+
+    if (first) first.textContent = '♫ Music: OFF · Tap to play';
+    if (second) second.textContent = '♫ Music OFF';
+
+  }
 }
 
-/* Start the experience at the countdown screen.
-   If the site is opened after Nepal midnight,
-   it immediately shows the New Year celebration. */
+/* LOAD YOUTUBE IFRAME API */
+
+const youtubeScript = document.createElement('script');
+youtubeScript.src = 'https://www.youtube.com/iframe_api';
+document.head.appendChild(youtubeScript);
+
+/* ---------------------------------
+   START EXPERIENCE
+--------------------------------- */
+
 if (Date.now() >= targetDate) {
   startJourney();
 }
