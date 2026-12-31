@@ -1,635 +1,893 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For My Sanuhh ❤️</title>
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#090510">
+<title>Just for Sanuhh 🌸 | 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --pink:#ff82b2;
-  --deep:#100b20;
-  --purple:#9d7aff;
-  --white:#fff5fb;
-  --glass:rgba(255,255,255,.075);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-  background:radial-gradient(ellipse at top,#30204c 0%,#160f29 45%,#090713 100%);
-  color:var(--white);
-  font-family:'Poppins',sans-serif;
-  min-height:100vh;
-  overflow-x:hidden;
-}
-button{font-family:inherit;cursor:pointer}
-#intro{
-  position:fixed;inset:0;z-index:1000;
-  display:flex;flex-direction:column;justify-content:center;align-items:center;
-  text-align:center;background:#100b20;
-  transition:opacity 1s,visibility 1s;
-}
-#intro.hide{opacity:0;visibility:hidden}
-.lily{font-size:75px;animation:float 3s infinite ease-in-out}
-.intro-title{font:clamp(35px,8vw,65px) 'Dancing Script';color:#ffb3d1;margin:20px}
-.intro-sub{letter-spacing:3px;font-size:11px;color:#d7c5e9}
-@keyframes float{50%{transform:translateY(-15px) rotate(5deg)}}
-
-#countdownScreen{
-  position:fixed;inset:0;z-index:900;background:#100b20;
-  display:none;flex-direction:column;align-items:center;justify-content:center;
-  text-align:center;padding:25px;
-}
-#countdownScreen.show{display:flex}
-.count-title{font:clamp(34px,7vw,58px) 'Dancing Script';color:#ffacd0}
-.count-sub{margin:15px 0 30px;color:#d9cce9}
-.timer{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.time-box{
-  min-width:72px;padding:18px 12px;border:1px solid #d78dbd66;
-  background:#ffffff0c;border-radius:16px;backdrop-filter:blur(12px)
-}
-.time-box strong{display:block;font-size:30px;color:#ffacd0}
-.time-box span{font-size:10px;letter-spacing:2px;color:#d8c9e7}
-#newYear{
-  position:fixed;inset:0;z-index:950;display:none;
-  background:rgba(9,5,20,.94);align-items:center;justify-content:center;
-  flex-direction:column;text-align:center;padding:25px
-}
-#newYear.show{display:flex}
-#newYear h1{font:clamp(48px,11vw,85px) 'Dancing Script';color:#ffacd0}
-#newYear p{margin:15px 0 30px;color:#e8d9f3}
-.primary-btn{
-  border:0;border-radius:30px;padding:14px 30px;
-  color:#251329;background:linear-gradient(120deg,#ffacd0,#c9a6ff);
-  font-weight:600;box-shadow:0 5px 30px #ff82b255;
-  transition:.3s
-}
-.primary-btn:hover{transform:translateY(-3px);box-shadow:0 8px 35px #ff82b288}
-
-#app{display:none;max-width:850px;margin:auto;padding:25px 18px 110px}
-header{text-align:center;padding:22px 0 30px}
-.brand{font:35px 'Dancing Script';color:#ffacd0}
-.small-line{font-size:10px;letter-spacing:3px;color:#bca9d2;margin-top:6px}
-.progress-wrap{height:3px;background:#ffffff18;border-radius:5px;margin:10px 0 25px}
-#progress{height:100%;width:11.11%;background:linear-gradient(90deg,#ff82b2,#a88aff);border-radius:5px;transition:.4s}
-.page{display:none;animation:pageIn .65s ease}
+:root{--pink:#ff8fbd;--pink2:#ffb8d4;--blue:#91baff;--purple:#a78bfa;--white:#fff5fb;--muted:#d4c4d8;--glass:rgba(255,255,255,.065);--border:rgba(255,190,220,.18)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--white);background:radial-gradient(ellipse at 15% 15%,rgba(107,44,115,.28),transparent 42%),radial-gradient(ellipse at 85% 80%,rgba(43,66,125,.23),transparent 42%),linear-gradient(145deg,#090510,#12091b 55%,#080b19);font-family:'Poppins',sans-serif;overflow-x:hidden}
+button{font:inherit}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.spark{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffd9ed;box-shadow:0 0 12px 3px rgba(255,143,189,.5);animation:twinkle var(--duration) ease-in-out infinite;opacity:0}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:.9;transform:scale(1.5)}}
+.petal{position:fixed;top:-35px;z-index:3;pointer-events:none;color:#ff9fc8;text-shadow:0 0 12px rgba(255,120,180,.7);animation:fall linear forwards}
+@keyframes fall{0%{transform:translate3d(0,-5vh,0) rotate(0);opacity:0}10%{opacity:.9}90%{opacity:.8}100%{transform:translate3d(80px,110vh,0) rotate(540deg);opacity:0}}
+.screen{position:relative;z-index:1;min-height:100vh;display:none;padding:35px 18px 100px;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+.screen.active{display:flex;animation:screenIn .9s ease both}
+@keyframes screenIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+h1,h2,h3,p{margin-top:0}
+.script{font-family:'Dancing Script',cursive;color:var(--pink2);text-shadow:0 0 25px rgba(255,130,190,.28)}
+.serif{font-family:'Playfair Display',serif}
+.eyebrow{color:#c9b4d9;letter-spacing:3px;text-transform:uppercase;font-size:10px;margin-bottom:12px}
+.glow-title{color:#ffd4e8;text-shadow:0 0 14px rgba(255,130,190,.55),0 0 35px rgba(255,130,190,.2)}
+.intro-screen{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:25px;text-align:center;background:radial-gradient(ellipse at center,rgba(94,39,100,.35),transparent 60%),#090510;transition:opacity 1.2s ease,visibility 1.2s ease}
+.intro-screen.hide{opacity:0;visibility:hidden;pointer-events:none}
+.lily-art{width:min(74vw,310px);height:280px;position:relative;margin-bottom:12px;filter:drop-shadow(0 0 24px rgba(255,115,190,.28))}
+.lily-art svg{width:100%;height:100%;overflow:visible}
+.lily-petal{transform-box:fill-box;transform-origin:50% 100%;animation:bloom 3s cubic-bezier(.2,.8,.2,1) both}
+.lily-petal:nth-child(2){animation-delay:.2s}.lily-petal:nth-child(3){animation-delay:.4s}.lily-petal:nth-child(4){animation-delay:.6s}.lily-petal:nth-child(5){animation-delay:.8s}.lily-petal:nth-child(6){animation-delay:1s}
+@keyframes bloom{from{transform:scale(.05) rotate(-15deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.intro-title{font-family:'Dancing Script',cursive;font-size:clamp(35px,8vw,58px);color:#ffc2dc;margin:0 0 8px;animation:fadeUp 1.5s 1.2s both}
+.intro-sub{color:#e7d3e5;font-size:13px;animation:fadeUp 1.5s 1.6s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.intro-small{margin-top:24px;color:#bfaac9;font-size:10px;letter-spacing:2px;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.5}}
+.countdown-wrap{width:min(100%,560px);padding:32px 20px;border:1px solid var(--border);border-radius:28px;background:rgba(25,13,34,.66);box-shadow:0 20px 80px rgba(0,0,0,.25),0 0 45px rgba(255,130,190,.07);backdrop-filter:blur(18px)}
+.countdown-title{font-family:'Dancing Script',cursive;font-size:clamp(35px,8vw,55px);line-height:1.15;color:#ffc4df;margin:8px 0 16px}
+.countdown-line{color:#e4d6e8;font-size:13px;line-height:1.8;margin:6px 0}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:28px 0 18px}
+.time-box{padding:14px 5px;border:1px solid rgba(255,171,211,.2);background:rgba(255,255,255,.055);border-radius:15px}
+.time-number{font-family:'Playfair Display',serif;font-size:clamp(24px,6vw,38px);color:#ffc1dd;display:block;font-variant-numeric:tabular-nums}
+.time-label{font-size:9px;color:#c6b4d2;letter-spacing:1.5px}
+.nepal-note{color:#bda9ca;font-size:10px;margin-top:16px}
+.music-btn,.main-btn,.nav-btn,.gift-btn{border:1px solid rgba(255,180,215,.35);color:#fff2fa;background:linear-gradient(135deg,rgba(255,133,187,.2),rgba(115,123,215,.17));border-radius:999px;padding:12px 21px;cursor:pointer;transition:.3s}
+.music-btn:hover,.main-btn:hover,.nav-btn:hover,.gift-btn:hover{transform:translateY(-3px);box-shadow:0 0 25px rgba(255,130,190,.22);border-color:rgba(255,180,215,.7)}
+.music-btn{margin-top:12px;font-size:11px}
+.topbar{display:none;position:fixed;top:0;left:0;right:0;z-index:10;padding:12px 16px;align-items:center;justify-content:space-between;background:rgba(9,5,16,.82);border-bottom:1px solid rgba(255,180,215,.12);backdrop-filter:blur(15px)}
+.topbar.show{display:flex}
+.brand{font-family:'Dancing Script',cursive;font-size:21px;color:#ffc1dc}
+.progress{height:3px;width:100%;position:absolute;left:0;bottom:-1px;background:rgba(255,255,255,.08)}
+.progress-fill{height:100%;width:9.09%;background:linear-gradient(90deg,#ff91bf,#91baff);transition:width .6s ease}
+.page{display:none;width:min(100%,850px);margin:auto;padding:90px 17px 140px;text-align:center;animation:screenIn .8s ease both}
 .page.active{display:block}
-@keyframes pageIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
-.page-heading{
-  font:clamp(35px,7vw,53px) 'Dancing Script';
-  color:#ffacd0;text-align:center;margin:20px 0 12px
-}
-.page-sub{text-align:center;color:#cbbbdc;font-size:13px;margin-bottom:28px;line-height:1.8}
-.glass{
-  background:var(--glass);border:1px solid #ffffff17;
-  border-radius:20px;padding:22px;margin:15px 0;
-  backdrop-filter:blur(12px);box-shadow:0 10px 35px #0002
-}
-.memory-date{font-size:11px;color:#ffacd0;letter-spacing:2px;margin-bottom:8px}
-.memory-title{font:25px 'Playfair Display';margin-bottom:9px}
-.memory-text{font-size:13px;line-height:1.9;color:#dfd3e9}
-.heart{color:#ff8ebc}
-.card-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.love-card{
-  min-height:125px;background:#ffffff0b;border:1px solid #ffffff1c;
-  border-radius:16px;padding:18px;text-align:center;
-  display:flex;align-items:center;justify-content:center;flex-direction:column;
-  transition:.3s;cursor:pointer
-}
-.love-card:hover{transform:translateY(-4px);border-color:#ff82b2}
-.love-card .emoji{font-size:26px;margin-bottom:9px}
-.love-card p{font-size:12px;line-height:1.7;color:#e7d9ee}
-.letter{
-  font:17px/2 'Playfair Display';color:#f5e9f3;
-  white-space:pre-line;min-height:250px
-}
-.signature{font:30px 'Dancing Script';color:#ffacd0;margin-top:20px}
-.quote{text-align:center;font:italic 19px/1.8 'Playfair Display';color:#f5dce9}
-.nav{
-  display:flex;justify-content:space-between;align-items:center;
-  gap:12px;margin-top:30px
-}
-.nav button{
-  border:1px solid #ffacd055;background:#ffffff0c;color:#fff;
-  padding:11px 21px;border-radius:25px
-}
-.nav button:disabled{opacity:.3;cursor:not-allowed}
-.page-number{font-size:11px;color:#c8b5dc}
-.little-universe{
-  position:relative;overflow:hidden;text-align:center;
-  min-height:300px;display:flex;align-items:center;justify-content:center;
-  flex-direction:column;
-  background:radial-gradient(circle at center,#62458c55,#ffffff04 65%);
-}
-.orbit{font-size:55px;animation:orbit 8s linear infinite}
-@keyframes orbit{to{transform:rotate(360deg)}}
-.promise-list{text-align:left;line-height:2.1;font-size:13px;color:#e7d9ee}
-.promise-list li{margin:8px 0}
-.final-love{text-align:center;padding:35px 10px}
-.final-love .big-lily{font-size:75px;animation:float 3s infinite}
-.final-love h2{font:clamp(39px,9vw,66px) 'Dancing Script';color:#ffacd0;margin:22px 0}
-.final-love p{line-height:2;color:#e9d9ee;font-size:14px}
-.final-text{font:clamp(30px,7vw,48px) 'Dancing Script';color:#ff9fc8;margin-top:45px;text-shadow:0 0 25px #ff82b288}
-.petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
-.petal{position:absolute;top:-30px;opacity:.5;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(600deg)}}
-.music-dock{
-  position:fixed;bottom:12px;left:50%;transform:translateX(-50%);
-  z-index:50;background:#211633ee;border:1px solid #ffacd044;
-  padding:10px 16px;border-radius:30px;display:flex;gap:12px;
-  align-items:center;box-shadow:0 5px 25px #0005;max-width:95vw
-}
-.music-dock button{background:none;border:0;color:#ffacd0;font-size:18px}
-#songName{font-size:10px;color:#e8d7ed;white-space:nowrap}
-#player{position:fixed;width:1px;height:1px;opacity:0;pointer-events:none}
-.spark{position:fixed;pointer-events:none;z-index:10;color:#ffd1e5;animation:sparkle 1s forwards}
-@keyframes sparkle{to{transform:translateY(-45px) scale(0);opacity:0}}
+.page-heading{font-family:'Dancing Script',cursive;font-size:clamp(39px,8vw,57px);color:#ffc2dc;margin:0 0 9px;line-height:1.15}
+.page-intro{font-size:12px;color:#cdbbd5;line-height:1.8;max-width:570px;margin:0 auto 28px}
+.glass{background:var(--glass);border:1px solid var(--border);border-radius:22px;backdrop-filter:blur(12px);box-shadow:0 15px 50px rgba(0,0,0,.16)}
+.memory-timeline{max-width:650px;margin:35px auto;position:relative;text-align:left}
+.memory-timeline:before{content:'';position:absolute;left:13px;top:10px;bottom:10px;width:1px;background:linear-gradient(#ff9dc8,#a9baff,transparent)}
+.memory{position:relative;margin:0 0 18px;padding:18px 18px 18px 42px;cursor:pointer;transition:.3s}
+.memory:before{content:'';position:absolute;left:7px;top:24px;width:13px;height:13px;border-radius:50%;background:#ffacd0;box-shadow:0 0 14px #ff8fbd}
+.memory:hover{transform:translateX(5px)}
+.memory-date{color:#9fb9ff;font-size:10px;letter-spacing:2px;margin-bottom:6px}
+.memory h3{font-family:'Playfair Display',serif;color:#ffe1ef;font-size:17px;margin:0 0 7px}
+.memory p{font-size:12px;color:#cdbed5;line-height:1.8;margin:0}
+.memory-more{display:none;color:#ffd0e4!important;padding-top:12px;margin-top:10px!important;border-top:1px solid rgba(255,190,220,.16)}
+.memory.open .memory-more{display:block}
+.reason-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:690px;margin:30px auto}
+.reason-card{min-height:135px;padding:17px 12px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;transition:.35s}
+.reason-card:hover{transform:translateY(-5px) scale(1.015);border-color:rgba(255,160,205,.5)}
+.reason-heart{font-size:27px;filter:drop-shadow(0 0 10px rgba(255,120,180,.45))}
+.reason-number{font-size:9px;letter-spacing:2px;color:#aebfff}
+.reason-text{font-size:11px;line-height:1.8;color:#f5dfea}
+.reason-card .reason-text{display:none}
+.reason-card.revealed .reason-text{display:block}
+.reason-card.revealed .tap-label{display:none}
+.tap-label{font-size:10px;color:#d1bdd7}
+.letter-envelope{max-width:560px;margin:35px auto;padding:30px 20px}
+.envelope-icon{font-size:66px;display:block;margin-bottom:12px;filter:drop-shadow(0 0 16px rgba(255,130,190,.35));animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(3deg)}}
+.letter-content{display:none;text-align:left;line-height:2;color:#f1dce9;font-size:13px;white-space:pre-line;margin-top:24px;padding:20px;border-radius:15px;background:rgba(255,255,255,.045);border:1px solid rgba(255,180,215,.14)}
+.letter-content.show{display:block}
+.letter-sign{font-family:'Dancing Script',cursive;font-size:27px;color:#ffc1dc;text-align:right;margin-top:20px}
+.quote-card{max-width:650px;padding:30px 23px;margin:28px auto;line-height:2;color:#f2deeb;font-size:14px}
+.quote-card .big-line{font-family:'Dancing Script',cursive;font-size:clamp(27px,6vw,39px);line-height:1.35;color:#ffc3dc;margin-bottom:18px}
+.doctor-card{max-width:650px;margin:25px auto;padding:30px 23px;line-height:2;font-size:13px;color:#f1dce9}
+.medical-icon{font-size:54px;margin-bottom:10px;filter:drop-shadow(0 0 16px rgba(145,186,255,.45))}
+.wish-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:680px;margin:25px auto}
+.wish{padding:19px 14px;font-size:12px;line-height:1.8;color:#f1dce9}
+.wish span{display:block;font-size:22px;margin-bottom:8px}
+.promise-card{max-width:650px;margin:25px auto;padding:25px;text-align:left;font-size:12px;line-height:2.1;color:#f0dce9}
+.promise-card p{margin:0 0 9px}
+.universe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:720px;margin:28px auto}
+.star-card{padding:22px 14px;transition:.35s}
+.star-card:hover{transform:translateY(-6px);border-color:rgba(145,186,255,.55);box-shadow:0 10px 30px rgba(145,186,255,.14)}
+.star-icon{font-size:28px;display:block;margin-bottom:10px}
+.star-card h3{font-family:'Playfair Display',serif;color:#ffd6e9;font-size:15px;margin-bottom:8px}
+.star-card p{font-size:11.5px;color:#d9c8e0;line-height:1.75;margin:0}
+.forward-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:690px;margin:25px auto;text-align:left}
+.forward-item{padding:18px 16px;display:flex;align-items:flex-start;gap:12px;transition:.3s}
+.forward-item:hover{transform:translateY(-4px);border-color:rgba(255,160,205,.45)}
+.forward-emoji{font-size:24px;line-height:1;flex-shrink:0;margin-top:2px}
+.forward-item h3{font-family:'Playfair Display',serif;font-size:14px;color:#ffe1ef;margin:0 0 5px}
+.forward-item p{font-size:11.5px;color:#d6c4dc;line-height:1.7;margin:0}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:780px;margin:28px auto}
+.photo-card{padding:10px;transition:.35s;text-align:center}
+.photo-card:hover{transform:translateY(-6px) rotate(.5deg);border-color:rgba(255,175,215,.55)}
+.photo-frame{position:relative;width:100%;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:linear-gradient(145deg,rgba(255,143,189,.15),rgba(145,186,255,.12));border:1px dashed rgba(255,190,220,.32);display:flex;align-items:center;justify-content:center}
+.photo-frame img{position:relative;z-index:2;width:100%;height:100%;object-fit:cover;display:none}
+.photo-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;color:#e4d0e6;font-size:11px;line-height:1.6}
+.photo-placeholder span{font-size:28px;margin-bottom:8px;opacity:.9}
+.photo-placeholder code{margin-top:6px;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.08);color:#ffc3df;font-size:10px}
+.photo-caption{margin:10px 4px 4px;font-family:'Dancing Script',cursive;font-size:20px;color:#ffc4df}
+.photo-sub{margin:0 4px 4px;font-size:10.5px;color:#c8b6d0}
+.heart-promise-box{max-width:650px;margin:25px auto;padding:32px 24px;line-height:2;font-size:13.5px;color:#f2deeb}
+.heart-promise-list{text-align:left;margin:18px 0;padding:0;list-style:none}
+.heart-promise-list li{padding:10px 14px;margin-bottom:10px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,180,215,.14);font-size:12.5px;line-height:1.8}
+.final-garden{max-width:600px;margin:10px auto 25px;padding:20px;overflow:hidden}
+.final-lily{width:min(75vw,300px);margin:0 auto;animation:finalBloom 3s ease-in-out infinite alternate;filter:drop-shadow(0 0 22px rgba(255,120,190,.35))}
+@keyframes finalBloom{from{transform:scale(.95)}to{transform:scale(1.04)}}
+.final-message{max-width:650px;margin:25px auto;padding:28px 22px;line-height:2;font-size:14px}
+.final-love{font-family:'Dancing Script',cursive;font-size:clamp(40px,9vw,66px);color:#ffb4d4;text-shadow:0 0 25px rgba(255,130,190,.45);line-height:1.2}
+.final-sub{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(16px,4vw,22px);color:#f4dce9;line-height:1.7}
+.gift-btn{margin:12px auto}
+.hidden-final{display:none}
+.hidden-final.show{display:block;animation:fadeUp 1.3s both}
+.nav-area{display:flex;align-items:center;justify-content:center;gap:13px;margin:35px auto 0;flex-wrap:wrap}
+.nav-btn{font-size:11px}
+.page-count{color:#bba8c8;font-size:10px;letter-spacing:2px;margin-top:18px}
+.firework{position:fixed;z-index:30;pointer-events:none;font-size:23px;animation:firework 1.7s ease-out forwards}
+@keyframes firework{0%{transform:scale(.2);opacity:0}20%{opacity:1}100%{transform:translate(var(--x),var(--y)) scale(1.8);opacity:0}}
+.new-year-overlay{position:fixed;inset:0;z-index:25;display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:20px;background:rgba(8,4,15,.93)}
+.new-year-overlay.show{display:flex;animation:screenIn .8s both}
+.new-year-overlay h1{font-family:'Dancing Script',cursive;color:#ffc0dc;font-size:clamp(48px,11vw,85px);text-shadow:0 0 30px rgba(255,130,190,.55);margin:0 0 10px}
+.new-year-overlay p{color:#e9d6e7;font-size:15px}
+.music-dock{position:fixed;right:12px;bottom:12px;z-index:15;width:225px;padding:12px;border:1px solid rgba(255,180,215,.3);border-radius:16px;background:rgba(15,8,24,.94);box-shadow:0 8px 30px rgba(0,0,0,.4);backdrop-filter:blur(15px)}
+.music-dock-title{color:#ffc1dc;font-family:'Playfair Display',serif;font-size:12px;margin:0 0 7px;text-align:center}
+.music-song-name{color:#e4d2e8;font-size:10px;text-align:center;margin:0 0 10px;min-height:15px}
+.music-controls{display:flex;align-items:center;justify-content:center;gap:8px}
+.music-toggle{width:100%;border:1px solid rgba(255,180,215,.35);color:#fff2fa;background:linear-gradient(135deg,rgba(255,133,187,.25),rgba(115,123,215,.2));border-radius:999px;padding:9px 12px;font-size:11px;cursor:pointer;transition:.25s}
+.music-toggle:hover{border-color:rgba(255,180,215,.8);box-shadow:0 0 18px rgba(255,130,190,.2)}
+.volume-row{display:flex;align-items:center;gap:9px;margin-top:10px;color:#d8c5df;font-size:10px}
+.volume-row input{flex:1;min-width:0;accent-color:#ff9fc8;cursor:pointer}
+.volume-value{min-width:28px;text-align:right;color:#ffc1dc;font-size:10px}
+.music-hint{color:#a995b5;font-size:9px;text-align:center;margin:8px 0 0}
+#youtubePlayer{position:fixed;width:200px;height:200px;left:-10000px;top:-10000px;opacity:0;pointer-events:none;overflow:hidden}
+#youtubePlayer iframe{width:200px;height:200px;border:0}
+@media(max-width:720px){.universe-grid,.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:500px){
-  #app{padding:15px 14px 110px}
-  .card-grid{grid-template-columns:1fr 1fr}
-  .glass{padding:18px}
-  .love-card{padding:12px;min-height:120px}
+.screen{padding:25px 13px 80px}
+.countdown-wrap{padding:26px 13px}
+.timer{gap:5px}
+.time-box{padding:12px 3px}
+.reason-grid,.wish-list,.forward-list,.universe-grid,.gallery-grid{gap:8px}
+.forward-list,.universe-grid{grid-template-columns:1fr}
+.reason-card{min-height:145px;padding:13px 8px}
+.wish{padding:15px 9px}
+.page{padding-top:82px;padding-bottom:220px}
+.nav-area{padding-bottom:15px}
+.music-dock{width:min(205px,calc(100vw - 16px));right:8px;bottom:8px;padding:9px}
 }
 </style>
 </head>
 
 <body>
-<div class="petals" id="petals"></div>
+<div id="particles"></div>
 
-<div id="intro">
-  <div class="lily">🌸</div>
-  <h1 class="intro-title">A Little Something for You</h1>
-  <p class="intro-sub">MADE WITH LOVE · JUST FOR YOU</p>
+<div class="music-dock">
+<div class="music-dock-title">🎵 Background Music 🌸</div>
+<p class="music-song-name" id="musicSongName">Perfect — Ed Sheeran</p>
+<div class="music-controls">
+<button class="music-toggle" id="musicToggle" onclick="toggleMusic()">♫ Music OFF · Tap to play</button>
+</div>
+<div class="volume-row">
+<span>🔉</span>
+<input type="range" id="volumeSlider" min="0" max="100" value="18" aria-label="Music volume" oninput="changeVolume(this.value)">
+<span class="volume-value" id="volumeValue">18%</span>
+</div>
+<p class="music-hint">Soft background music · Adjust volume</p>
 </div>
 
-<div id="countdownScreen">
-  <div style="font-size:45px;margin-bottom:15px">💗</div>
-  <h1 class="count-title">A New Year With You</h1>
-  <p class="count-sub">Something special is waiting for you, Sanuhh...</p>
-  <div class="timer">
-    <div class="time-box"><strong id="days">00</strong><span>DAYS</span></div>
-    <div class="time-box"><strong id="hours">00</strong><span>HOURS</span></div>
-    <div class="time-box"><strong id="minutes">00</strong><span>MINUTES</span></div>
-    <div class="time-box"><strong id="seconds">00</strong><span>SECONDS</span></div>
-  </div>
-  <p style="margin-top:30px;font-size:11px;color:#cbbbdc">UNTIL JANUARY 1, 2027 · NEPAL TIME 🇳🇵</p>
+<div id="youtubePlayer"></div>
+
+<div class="intro-screen" id="intro">
+<div class="lily-art">
+<svg viewBox="0 0 300 280" role="img" aria-label="Magical pink lily">
+<defs>
+<radialGradient id="petalPink" cx="50%" cy="20%" r="80%"><stop offset="0%" stop-color="#fff0f7"/><stop offset="45%" stop-color="#ff9fc9"/><stop offset="100%" stop-color="#bd4f91"/></radialGradient>
+<radialGradient id="petalLight" cx="50%" cy="20%" r="80%"><stop offset="0%" stop-color="#fff6fb"/><stop offset="50%" stop-color="#ffc1df"/><stop offset="100%" stop-color="#d56ba7"/></radialGradient>
+<filter id="lilyGlow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<path d="M150 165 C145 210 150 235 142 275" stroke="#6caa83" stroke-width="5" fill="none"/>
+<path d="M146 232 Q95 195 75 226 Q110 245 146 239" fill="#4c946d" opacity=".85"/>
+<path d="M147 252 Q195 210 226 235 Q190 263 147 260" fill="#438760" opacity=".85"/>
+<g filter="url(#lilyGlow)">
+<path class="lily-petal" d="M150 157 C115 117 78 65 112 30 C148 38 159 100 150 157Z" fill="url(#petalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M151 157 C170 100 204 49 235 68 C238 111 191 146 151 157Z" fill="url(#petalLight)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M150 158 C200 133 253 126 263 160 C235 191 187 177 150 158Z" fill="url(#petalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M150 158 C170 204 166 243 139 252 C109 222 126 182 150 158Z" fill="url(#petalLight)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M150 158 C105 191 62 201 43 171 C57 133 111 139 149 158Z" fill="url(#petalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M149 157 C107 119 104 76 130 60 C166 79 166 121 149 157Z" fill="url(#petalLight)" stroke="#ffd5e9" stroke-width="1.2"/>
+</g>
+<g stroke="#f6d17c" stroke-width="2" stroke-linecap="round">
+<path d="M150 157 Q136 113 122 103"/><path d="M150 157 Q174 112 190 104"/><path d="M150 157 Q196 147 213 150"/><path d="M150 157 Q165 194 170 209"/><path d="M150 157 Q112 174 95 179"/>
+</g>
+<g fill="#ffe6a8"><circle cx="122" cy="103" r="3"/><circle cx="190" cy="104" r="3"/><circle cx="213" cy="150" r="3"/><circle cx="170" cy="209" r="3"/><circle cx="95" cy="179" r="3"/></g>
+</svg>
+</div>
+<h1 class="intro-title">Just for you, Pukuuu 🌸</h1>
+<p class="intro-sub">A little world made with lots of love.</p>
+<div class="intro-small">A LITTLE NEW YEAR MAGIC IS WAITING...</div>
 </div>
 
-<div id="newYear">
-  <div style="font-size:65px">🎆</div>
-  <h1>Happy New Year, Sanuhh!</h1>
-  <p>Another year begins, and I have a little surprise for you. ❤️</p>
-  <button class="primary-btn" onclick="startJourney()">Open Your Surprise 💌</button>
+<section class="screen active" id="countdownScreen">
+<div class="countdown-wrap">
+<div class="eyebrow">A little surprise for someone special</div>
+<h1 class="countdown-title">Just for Sanuhh 🌸</h1>
+<p class="countdown-line">Ready for a little New Year magic? ✨</p>
+<p class="countdown-line">Something special is waiting for you, Babe. ❤️</p>
+<p class="countdown-line">A new year, a new chapter, and more memories with you. 🌸</p>
+<div class="timer">
+<div class="time-box"><span class="time-number" id="days">00</span><span class="time-label">DAYS</span></div>
+<div class="time-box"><span class="time-number" id="hours">00</span><span class="time-label">HOURS</span></div>
+<div class="time-box"><span class="time-number" id="minutes">00</span><span class="time-label">MINUTES</span></div>
+<div class="time-box"><span class="time-number" id="seconds">00</span><span class="time-label">SECONDS</span></div>
+</div>
+<p class="nepal-note">Counting down to 1 January 2027 · Nepal Time 🇳🇵</p>
+<button class="music-btn" onclick="toggleMusic()" id="musicButton">♫ Music: OFF · Tap to play</button>
+</div>
+</section>
+
+<header class="topbar" id="topbar">
+<div class="brand">Just for Sanuhh 🌸</div>
+<button class="music-btn" onclick="toggleMusic()" id="musicButtonTop">♫ Music OFF</button>
+<div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+</header>
+
+<div class="new-year-overlay" id="newYearOverlay">
+<div style="font-size:65px">🌸✨🎆</div>
+<h1>HAPPY NEW YEAR 2027!</h1>
+<p>MY FAVOURITE PERSON! ❤️</p>
+<p>Let's make more beautiful memories, Kajukatli.</p>
+<button class="main-btn" onclick="closeNewYear()">Open your surprise 🌷</button>
 </div>
 
-<div id="app">
-  <header>
-    <div class="brand">For My Sanuhh ❤️</div>
-    <div class="small-line">A LITTLE WORLD MADE JUST FOR YOU</div>
-  </header>
-  <div class="progress-wrap"><div id="progress"></div></div>
+<main>
 
-  <!-- PAGE 1 -->
-  <section class="page active" id="page1">
-    <h1 class="page-heading">Our 2026 Memories</h1>
-    <p class="page-sub">A few moments that became special because they had you in them. ✨</p>
-
-    <div class="glass">
-      <div class="memory-date">OCTOBER 17, 2026</div>
-      <h2 class="memory-title">A Beginning to Remember 🌷</h2>
-      <p class="memory-text">One of those moments that became a part of our story. Maybe an ordinary day to the world, but a memory I want to keep close.</p>
-    </div>
-    <div class="glass">
-      <div class="memory-date">NOVEMBER 21, 2026</div>
-      <h2 class="memory-title">Yabesh Thapa Concert 🎶</h2>
-      <p class="memory-text">The music, the atmosphere, and the memories we made together. Firfirey became more than just a song that day. It became a little part of our story.</p>
-    </div>
-    <div class="glass">
-      <div class="memory-date">DECEMBER 8, 2026</div>
-      <h2 class="memory-title">My Birthday 🎂</h2>
-      <p class="memory-text">You made my birthday feel so special. It wasn't just about the birthday itself; it was about the way you made me feel loved and remembered. I'll always appreciate that.</p>
-    </div>
-    <div class="glass">
-      <div class="memory-date">DECEMBER 12, 2026</div>
-      <h2 class="memory-title">Our Tea Date ☕</h2>
-      <p class="memory-text">A simple tea date, but a beautiful memory. Sometimes the smallest moments become the ones we remember the most.</p>
-    </div>
-    <div class="glass">
-      <div class="memory-date">DECEMBER 13, 2026</div>
-      <h2 class="memory-title">Another Little Date 🌸</h2>
-      <p class="memory-text">Another day, another memory, and another reason to feel grateful for the time we get to spend together.</p>
-    </div>
-    <div class="glass">
-      <div class="memory-date">DECEMBER 23, 2026</div>
-      <h2 class="memory-title">One More Beautiful Day 💗</h2>
-      <p class="memory-text">A day I want to remember. I hope we keep collecting little memories like these in the years ahead.</p>
-    </div>
-  </section>
-
-  <!-- PAGE 2 -->
-  <section class="page" id="page2">
-    <h1 class="page-heading">Why You're Important to Me</h1>
-    <p class="page-sub">Ten little reminders. Tap each card. 💕</p>
-    <div class="card-grid" id="loveCards"></div>
-  </section>
-
-  <!-- PAGE 3 -->
-  <section class="page" id="page3">
-    <h1 class="page-heading">A Letter for You</h1>
-    <p class="page-sub">Some things are easier to write from the heart.</p>
-    <div class="glass">
-      <div class="letter" id="letterText"></div>
-      <div class="signature">With all my love, Abish ❤️</div>
-    </div>
-  </section>
-
-  <!-- PAGE 4 -->
-  <section class="page" id="page4">
-    <h1 class="page-heading">Never Change, Kajukatli</h1>
-    <p class="page-sub">A little reminder for someone very special.</p>
-    <div class="glass">
-      <div style="text-align:center;font-size:55px;margin:10px">🍬</div>
-      <p class="quote">"Never stop being the person you are. Your little habits, your unique way of talking, your smile, your silly moments — they are all parts of what makes you you."</p>
-      <p class="memory-text" style="text-align:center;margin-top:22px">Keep dreaming. Keep growing. Keep being yourself. You don't have to become someone else to be enough. ❤️</p>
-    </div>
-    <div class="glass">
-      <h2 class="memory-title" style="text-align:center">A little reminder 🌷</h2>
-      <p class="memory-text" style="text-align:center">You deserve kindness, patience, happiness, respect, and all the good things life has to offer. Don't ever forget that.</p>
-    </div>
-  </section>
-
-  <!-- PAGE 5 -->
-  <section class="page" id="page5">
-    <h1 class="page-heading">My Future Doctor 🩺</h1>
-    <p class="page-sub">A little page for your dreams and your future.</p>
-    <div class="glass" style="text-align:center">
-      <div style="font-size:65px">👩‍⚕️</div>
-      <h2 class="memory-title" style="margin-top:15px">Future Doctor, Kajukatli!</h2>
-      <p class="memory-text">I know you have dreams that matter to you. Keep working towards them, one step at a time. The CEE journey may have difficult days, but don't let one difficult day make you doubt your whole future.</p>
-    </div>
-    <div class="glass">
-      <h2 class="memory-title">A few things I hope you remember</h2>
-      <ul class="promise-list">
-        <li>🌸 Your dreams are worth working for.</li>
-        <li>📚 Progress matters more than perfection.</li>
-        <li>💗 Take breaks and look after yourself.</li>
-        <li>✨ You are allowed to learn at your own pace.</li>
-        <li>🩺 I hope you get to wear that doctor's coat one day.</li>
-      </ul>
-    </div>
-    <p class="quote">"One day, all those little efforts will become a beautiful story."</p>
-  </section>
-
-  <!-- PAGE 6 -->
-  <section class="page" id="page6">
-    <h1 class="page-heading">Our 2027 Wishes</h1>
-    <p class="page-sub">A new chapter, with new memories waiting to happen.</p>
-    <div class="glass">
-      <h2 class="memory-title">Things I wish for us 💗</h2>
-      <ul class="promise-list">
-        <li>🌷 More beautiful memories together.</li>
-        <li>☕ More little dates and random conversations.</li>
-        <li>🎶 More songs that remind us of special moments.</li>
-        <li>😂 More laughter and silly memories.</li>
-        <li>🤝 More understanding and honest communication.</li>
-        <li>🌱 More growth, both individually and together.</li>
-        <li>❤️ More patience, kindness, and care.</li>
-      </ul>
-    </div>
-    <div class="glass">
-      <h2 class="memory-title">My promises</h2>
-      <p class="memory-text">I'll keep learning how to communicate better, listen better, and appreciate the little things. I want our memories to be filled with respect, trust, happiness, and understanding.</p>
-    </div>
-  </section>
-
-  <!-- PAGE 7 -->
-  <section class="page" id="page7">
-    <h1 class="page-heading">Our Little Universe 🌌</h1>
-    <p class="page-sub">Somewhere in this huge universe, we made our own little world.</p>
-    <div class="glass little-universe">
-      <div class="orbit">🌙</div>
-      <h2 class="memory-title" style="margin-top:20px">You & Me</h2>
-      <p class="memory-text" style="max-width:400px">Our little universe is made of ordinary days, unexpected laughter, favourite songs, tiny memories, conversations, and moments that mean more than words can explain.</p>
-      <div style="font-size:30px;margin-top:25px">✨ 💗 ✨</div>
-    </div>
-    <div class="glass">
-      <h2 class="memory-title">Our little universe is made of...</h2>
-      <ul class="promise-list">
-        <li>🌸 The memories we already have.</li>
-        <li>🎵 Songs that bring back special moments.</li>
-        <li>☕ Simple dates that become unforgettable.</li>
-        <li>🌙 Conversations that make ordinary days special.</li>
-        <li>💫 All the little moments still waiting for us.</li>
-      </ul>
-    </div>
-    <p class="quote">"The best memories aren't always the biggest ones. Sometimes they're simply the moments when we feel happy to be there."</p>
-  </section>
-
-  <!-- PAGE 8 -->
-  <section class="page" id="page8">
-    <h1 class="page-heading">A Promise From My Heart</h1>
-    <p class="page-sub">Something I genuinely want you to know.</p>
-    <div class="glass">
-      <div style="font-size:45px;text-align:center;margin-bottom:18px">💌</div>
-      <p class="memory-text" style="font-size:14px;line-height:2.2">
-        Sanuhh,<br><br>
-        I know I haven't always shown you the love, care, and understanding that you deserve. There have been moments when my actions or words may have hurt you, and I don't want to pretend that those moments didn't happen.<br><br>
-        I know that saying sorry is not enough if I don't try to do better. I have my mistakes, and I am still learning. I want to become better at listening to you, understanding your feelings, communicating honestly, and showing you that I care through my actions, not just my words.<br><br>
-        You deserve to feel appreciated, respected, heard, and cared for. I don't want you to have to keep asking for the little things that should come naturally from someone who cares about you.<br><br>
-        I cannot promise that I'll never make a mistake again, but I can promise to take responsibility, learn from them, and genuinely try to improve. I want to give you the kind of care and affection you deserve, while also respecting your feelings and your space.<br><br>
-        Thank you for the beautiful memories, for the moments you've made special, and for being part of my year. I'm sorry for the times I could have treated you better.<br><br>
-        I hope 2027 brings us more understanding, healthier communication, and many happy memories.
-      </p>
-      <div class="signature">I'm going to keep trying. ❤️</div>
-    </div>
-  </section>
-
-  <!-- PAGE 9 -->
-  <section class="page" id="page9">
-    <h1 class="page-heading">One Last Little Surprise</h1>
-    <p class="page-sub">If you made it all the way here, this last page is for you.</p>
-    <div class="glass final-love">
-      <div class="big-lily">🌸</div>
-      <h2>My Favourite Person</h2>
-      <p>
-        Thank you for being part of my 2026.<br>
-        Thank you for making my birthday special.<br>
-        Thank you for the memories, the laughter,<br>
-        and all those little moments.<br><br>
-        I hope your 2027 is filled with happiness,<br>
-        good health, success, and beautiful surprises.<br><br>
-        Keep smiling, keep dreaming,<br>
-        and never forget how much you matter.
-      </p>
-      <div style="font-size:35px;margin-top:25px">💗 ✨ 🌷</div>
-      <div class="final-text">I LOVE YOU, SANUHH ❤️</div>
-    </div>
-  </section>
-
-  <div class="nav">
-    <button id="prevBtn" onclick="changePage(-1)" disabled>← Previous</button>
-    <span class="page-number" id="pageNumber">1 / 9</span>
-    <button id="nextBtn" onclick="changePage(1)">Next →</button>
-  </div>
+<!-- PAGE 1 -->
+<section class="page" id="page1">
+<div class="eyebrow">A year full of little moments</div>
+<h1 class="page-heading">Our 2026 Memories ❤️</h1>
+<p class="page-intro">Some moments may look small to the world, but they mean so much to me. Tap each memory to open it. ❤️</p>
+<div class="memory-timeline">
+<article class="memory glass" onclick="this.classList.toggle('open')">
+<div class="memory-date">OCTOBER 17, 2026</div><h3>Another Little HI 💗</h3>
+<p>Feri euta sano HI, another little moment that became part of our story.</p>
+<p class="memory-more">Sometimes a little conversation can become a beautiful memory. I'm glad that little HI became one of ours.</p>
+</article>
+<article class="memory glass" onclick="this.classList.toggle('open')">
+<div class="memory-date">OCTOBER 27, 2026</div><h3>Our RLT Memory 🌸</h3>
+<p>We sat together at RLT.</p>
+<p class="memory-more">We sat together at RLT. A simple memory that stayed with me.</p>
+</article>
+<article class="memory glass" onclick="this.classList.toggle('open')">
+<div class="memory-date">NOVEMBER 21, 2026</div><h3>Yabesh Thapa Concert 🎶</h3>
+<p>Firfirey playing, the music, and you beside me.</p>
+<p class="memory-more">Yabesh Thapa ko concert, 'Firfirey' bajirako thiyo, ani timi mero saath ma thiyau. Mero lagi chai tyo din ekdam special memory banera basyo.</p>
+</article>
+<article class="memory glass" onclick="this.classList.toggle('open')">
+<div class="memory-date">DECEMBER 8, 2026</div><h3>MY Birthday 🎂</h3>
+<p>You made my birthday feel extra special.</p>
+<p class="memory-more">Timile mero birthday celebrate garera mero din lai yeti special banaidiyau. Thank you for making me feel special, Sanuhh. ❤️</p>
+</article>
+<article class="memory glass" onclick="this.classList.toggle('open')">
+<div class="memory-date">DECEMBER 12, 2026</div><h3>Chiya Bhet ☕</h3>
+<p>A little tea date and a lovely memory.</p>
+<p class="memory-more">Chiya Bhet ma sangai chiya piyeko tyo sano moment pani mero lagi special chha. Sometimes simple moments become the best memories.</p>
+</article>
+<article class="memory glass" onclick="this.classList.toggle('open')">
+<div class="memory-date">DECEMBER 13, 2026</div><h3>Our Little Date 💕</h3>
+<p>Just the two of us. No crowd, no rush.</p>
+<p class="memory-more">Just the two of us. No crowd, no rush, just our little moment together. A day I will always remember.</p>
+</article>
+<article class="memory glass" onclick="this.classList.toggle('open')">
+<div class="memory-date">DECEMBER 23, 2026</div><h3>Another Date Together 🌷</h3>
+<p>Another day, another beautiful memory with you.</p>
+<p class="memory-more">No matter how simple the day was, having you there made it a memory worth keeping.</p>
+</article>
 </div>
+<p class="page-intro">And honestly, these are only a few of the moments I want to keep forever. ❤️</p>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(2)">Next: Why You Matter 💗 →</button></div>
+<div class="page-count">PAGE 1 / 11</div>
+</section>
 
-<div class="music-dock" id="musicDock" style="display:none">
-  <button onclick="previousSong()">⏮</button>
-  <button id="playBtn" onclick="toggleMusic()">▶</button>
-  <span id="songName">Perfect — Ed Sheeran</span>
-  <button onclick="nextSong()">⏭</button>
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+<div class="eyebrow">Ten little reasons</div>
+<h1 class="page-heading">Why You Are Important to Me 💗</h1>
+<p class="page-intro">Tap every heart and petal. Each one holds something I want you to know, Pukuuu.</p>
+<div class="reason-grid">
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">💗</span><span class="reason-number">REASON 01</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">Even hearing your soft breathing when you fall asleep on our calls feels peaceful and special to me. It's a little moment I secretly treasure.</span></div>
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">🌸</span><span class="reason-number">REASON 02</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">I love how you care for me, even in the smallest things. You make me feel valued and cared for.</span></div>
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">🫶</span><span class="reason-number">REASON 03</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">I love how you protect me and look out for me. It means a lot knowing you care about my happiness and well-being.</span></div>
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">💌</span><span class="reason-number">REASON 04</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">Timi le malai samjhaune, bujhaune ra maya garne tarika nai mero lagi special chha. You make me feel understood.</span></div>
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">✨</span><span class="reason-number">REASON 05</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">It's not just one memory. Every conversation, every call, every laugh and every little second with you matters to me.</span></div>
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">😊</span><span class="reason-number">REASON 06</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">Even on my hardest or saddest days, seeing your smile makes my whole day better. Your smile is one of my favourite views.</span></div>
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">🦋</span><span class="reason-number">REASON 07</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">I admire how strong you are. Timi galat lai galat ra sahi lai sahi bhanna kahile daraudainau. Never lose that courage, Kajukatli.</span></div>
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">🌷</span><span class="reason-number">REASON 08</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">I admire your dreams and the effort you put into your future. I genuinely want to see you achieve everything you work for.</span></div>
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">💞</span><span class="reason-number">REASON 09</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">I once wished and yearned to have someone like you in my life. And now I genuinely feel so lucky that I have you.</span></div>
+<div class="reason-card glass" onclick="this.classList.toggle('revealed')"><span class="reason-heart">❤️</span><span class="reason-number">REASON 10</span><span class="tap-label">Tap to reveal ✨</span><span class="reason-text">Maile khojeko, mageko, chaiyeko ra rojeko manche timi nai hau. You are the person I searched for, wished for, wanted and chose.</span></div>
 </div>
-<div id="player"></div>
+<p class="page-intro">And these are just ten reasons. There are so many more I could never fit into one page. ❤️</p>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(1)">← Back</button><button class="nav-btn" onclick="goPage(3)">Open my letter 💌 →</button></div>
+<div class="page-count">PAGE 2 / 11</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+<div class="eyebrow">A few words from my heart</div>
+<h1 class="page-heading">A Letter for You 💌</h1>
+<p class="page-intro">I wrote something for you. Take your time, Babe.</p>
+<div class="letter-envelope glass">
+<span class="envelope-icon">💌</span>
+<h2 class="script" style="font-size:34px;margin-bottom:8px">For my Sanuhh</h2>
+<p style="font-size:12px;color:#cbb9d5">Open when you're ready, Pukuuu ❤️</p>
+<button class="main-btn" onclick="openLetter()" id="openLetterBtn">Open your letter 🌷</button>
+<div class="letter-content" id="letterContent"></div>
+</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(2)">← Back</button><button class="nav-btn" onclick="goPage(4)">Next page →</button></div>
+<div class="page-count">PAGE 3 / 11</div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+<div class="eyebrow">One thing I hope you always remember</div>
+<h1 class="page-heading">Never Change, Kajukatli 🌸</h1>
+<div class="quote-card glass">
+<div class="final-lily" style="font-size:65px">🌸</div>
+<div class="big-line">“Timi sadhai ahile jastai hunu...”</div>
+<p>Timi sadhai ahile jasto chhau, testai rahanu hai. Happy, cheerful, funny and full of life.</p>
+<p>Timi hasda, ramailo kura garda ra afno cute nature dekhauda everything feels a little brighter.</p>
+<p>Life ma j jasto situation aaye pani, timro yo happiness ra beautiful personality kahile naharaunu.</p>
+<p>I hope you always find reasons to smile, laugh loudly, enjoy little things and be proud of the person you are becoming.</p>
+<div class="script" style="font-size:32px;margin-top:22px">Keep smiling, Kajukatli. ❤️</div>
+</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(3)">← Back</button><button class="nav-btn" onclick="goPage(5)">Next page →</button></div>
+<div class="page-count">PAGE 4 / 11</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+<div class="eyebrow">A dream worth believing in</div>
+<h1 class="page-heading">My Future Doctor 🩺</h1>
+<p class="page-intro">For the girl with big dreams and a strong heart.</p>
+<div class="doctor-card glass">
+<div class="medical-icon">🩺✨</div>
+<h2 class="script" style="font-size:36px">You've got this, Pukuuu!</h2>
+<p>I know your dream means so much to you. I know it takes hard work, patience, courage and dedication.</p>
+<p>There may be difficult days, tiring days and moments when things feel challenging. But please don't forget how capable and strong you are.</p>
+<p style="font-family:'Playfair Display',serif;font-size:16px;line-height:2;color:#ffc5df;margin:25px 0">Malai biswas cha, timi CEE crack garera padhera doctor banera Mami, Baba, DD ra malai sabailai proud feel garaunechhau.</p>
+<p>I believe in you, Sanuhh. ❤️</p>
+<p>Keep learning, keep working towards your dream and don't forget to take care of yourself along the way.</p>
+<div class="script" style="font-size:30px;margin-top:23px">Future Doctor Aashna 🩺</div>
+</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(4)">← Back</button><button class="nav-btn" onclick="goPage(6)">Next page →</button></div>
+<div class="page-count">PAGE 5 / 11</div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page" id="page6">
+<div class="eyebrow">A new chapter together</div>
+<h1 class="page-heading">Our 2027 Wishes &amp; Promises ✨</h1>
+<p class="page-intro">A few things I hope this new year brings for you and for us.</p>
+<h2 class="script" style="font-size:32px;margin:10px 0 12px">Wishes for 2027</h2>
+<div class="wish-list">
+<div class="wish glass"><span>🌸</span>May 2027 bring you peace, good health, and endless reasons to smile, Sanuhh.</div>
+<div class="wish glass"><span>📚</span>May every late-night study session bring you closer to your dream of becoming a doctor.</div>
+<div class="wish glass"><span>☕</span>More simple tea dates, quiet walks, and laughter that makes us forget the time.</div>
+<div class="wish glass"><span>🫶</span>More patience, deeper understanding, and growing stronger together through every season.</div>
+</div>
+<h2 class="script" style="font-size:32px;margin:28px 0 12px">Little Promises</h2>
+<div class="promise-card glass">
+<p>✨ I promise to keep cheering for you, especially on the days you feel tired or doubt yourself.</p>
+<p>💗 I promise to listen to you with an open heart and value the little things you share with me.</p>
+<p>🌷 I promise to protect your peace and never make you feel like you have to face things alone.</p>
+<p>❤️ I promise to keep choosing you, respecting you, and making more memories worth keeping.</p>
+</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(5)">← Back</button><button class="nav-btn" onclick="goPage(7)">Next: Our Little Universe 🌌 →</button></div>
+<div class="page-count">PAGE 6 / 11</div>
+</section>
+
+<!-- PAGE 7 -->
+<section class="page" id="page7">
+<div class="eyebrow">Everything that feels like home</div>
+<h1 class="page-heading">Our Little Universe 🌌</h1>
+<p class="page-intro">Out of everything happening in the world, these are the quiet little corners that belong just to us.</p>
+<div class="universe-grid">
+<div class="star-card glass"><span class="star-icon">🌙</span><h3>Late-Night Calls</h3><p>Even when words run out and only soft breathing fills the line, it feels like the calmest place in the world.</p></div>
+<div class="star-card glass"><span class="star-icon">🎶</span><h3>Our Songs</h3><p>Whenever 'Firfirey' or a soft melody plays, my mind immediately wanders back to standing beside you.</p></div>
+<div class="star-card glass"><span class="star-icon">☕</span><h3>Simple Moments</h3><p>We don't need fancy plans. A cup of chiya, a quiet corner, and your laugh are enough to make my whole day.</p></div>
+<div class="star-card glass"><span class="star-icon">💬</span><h3>Our Little Names</h3><p>Sanuhh, Pukuuu, Kajukatli, Babe — every name carries a different smile and a different memory of you.</p></div>
+<div class="star-card glass"><span class="star-icon">🩺</span><h3>Shared Dreams</h3><p>Watching you chase your dream with courage makes me prouder of you than words can ever explain.</p></div>
+<div class="star-card glass"><span class="star-icon">🌸</span><h3>Your Energy</h3><p>Your honesty, your warmth, and the way you care deeply about the people you love make everything brighter.</p></div>
+</div>
+<div class="quote-card glass" style="margin-top:20px">
+<div class="big-line" style="margin-bottom:8px">“In a loud world, you are my quiet favourite place.”</div>
+<p style="margin:0;color:#d9c8e0;font-size:12.5px">Thank you for making 2026 feel warmer just by being in it, Sanuhh. ✨</p>
+</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(6)">← Back</button><button class="nav-btn" onclick="goPage(8)">Next: What I Look Forward To 💕 →</button></div>
+<div class="page-count">PAGE 7 / 11</div>
+</section>
+
+<!-- PAGE 8 -->
+<section class="page" id="page8">
+<div class="eyebrow">All the days still waiting for us</div>
+<h1 class="page-heading">Little Things I Look Forward To 💕</h1>
+<p class="page-intro">2026 gave us memories I'll treasure forever. Here are the little moments I can't wait to live with you in 2027.</p>
+<div class="forward-list">
+<div class="forward-item glass"><span class="forward-emoji">☕</span><div><h3>More Chiya Dates</h3><p>Sitting across from you, talking about everything and nothing, until our cups are empty.</p></div></div>
+<div class="forward-item glass"><span class="forward-emoji">🎂</span><div><h3>Celebrating Your Milestones</h3><p>Being right there to cheer the loudest for your birthday, your wins, and every step toward your dream.</p></div></div>
+<div class="forward-item glass"><span class="forward-emoji">🎶</span><div><h3>More Live Music &amp; Walks</h3><p>Singing along to songs we love and turning ordinary evenings into memories we'll look back on.</p></div></div>
+<div class="forward-item glass"><span class="forward-emoji">📸</span><div><h3>Filling Our Gallery</h3><p>Taking more candid pictures, silly selfies, and photos that remind us how happy we were right there.</p></div></div>
+<div class="forward-item glass"><span class="forward-emoji">🩺</span><div><h3>Watching You Succeed</h3><p>Seeing you crack CEE and step closer to wearing that white coat with so much pride.</p></div></div>
+<div class="forward-item glass"><span class="forward-emoji">🌙</span><div><h3>Everyday Check-Ins</h3><p>All the simple "good morning", "did you eat?", and "call me when you're free" moments that mean the most.</p></div></div>
+</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(7)">← Back</button><button class="nav-btn" onclick="goPage(9)">Next: Our Photo Gallery 📸 →</button></div>
+<div class="page-count">PAGE 8 / 11</div>
+</section>
+
+<!-- PAGE 9 -->
+<section class="page" id="page9">
+<div class="eyebrow">Snapshots worth keeping forever</div>
+<h1 class="page-heading">Our Photo Gallery 📸</h1>
+<p class="page-intro">A little corner saved just for our favourite photos, Sanuhh. Add your pictures inside the <code>photos/</code> folder using the filenames shown below.</p>
+<div class="gallery-grid">
+<figure class="photo-card glass" style="margin:0"><div class="photo-frame"><div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo1.jpg</code></div><img src="photos/photo1.jpg" alt="Memory 1" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'"></div><figcaption class="photo-caption">Memory 01</figcaption><p class="photo-sub">photos/photo1.jpg</p></figure>
+<figure class="photo-card glass" style="margin:0"><div class="photo-frame"><div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo2.jpg</code></div><img src="photos/photo2.jpg" alt="Memory 2" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'"></div><figcaption class="photo-caption">Memory 02</figcaption><p class="photo-sub">photos/photo2.jpg</p></figure>
+<figure class="photo-card glass" style="margin:0"><div class="photo-frame"><div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo3.jpg</code></div><img src="photos/photo3.jpg" alt="Memory 3" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'"></div><figcaption class="photo-caption">Memory 03</figcaption><p class="photo-sub">photos/photo3.jpg</p></figure>
+<figure class="photo-card glass" style="margin:0"><div class="photo-frame"><div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo4.jpg</code></div><img src="photos/photo4.jpg" alt="Memory 4" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'"></div><figcaption class="photo-caption">Memory 04</figcaption><p class="photo-sub">photos/photo4.jpg</p></figure>
+<figure class="photo-card glass" style="margin:0"><div class="photo-frame"><div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo5.jpg</code></div><img src="photos/photo5.jpg" alt="Memory 5" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'"></div><figcaption class="photo-caption">Memory 05</figcaption><p class="photo-sub">photos/photo5.jpg</p></figure>
+<figure class="photo-card glass" style="margin:0"><div class="photo-frame"><div class="photo-placeholder"><span>📸</span>Add your photo<code>photos/photo6.jpg</code></div><img src="photos/photo6.jpg" alt="Memory 6" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none';this.previousElementSibling.style.display='flex'"></div><figcaption class="photo-caption">Memory 06</figcaption><p class="photo-sub">photos/photo6.jpg</p></figure>
+</div>
+<p class="page-intro" style="margin-top:8px">Every picture we add here is another reason to smile when we look back at 2026 and 2027. ❤️</p>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(8)">← Back</button><button class="nav-btn" onclick="goPage(10)">Next: A Promise From My Heart 💞 →</button></div>
+<div class="page-count">PAGE 9 / 11</div>
+</section>
+
+<!-- PAGE 10 -->
+<section class="page" id="page10">
+<div class="eyebrow">Before we step into the final page</div>
+<h1 class="page-heading">A Promise From My Heart 💞</h1>
+<p class="page-intro">Not big dramatic promises — just real, honest ones I want to keep for you every single day.</p>
+<div class="heart-promise-box glass">
+<div class="script" style="font-size:32px;margin-bottom:10px">Always in your corner, Sanuhh</div>
+<p>Life will have bright days and exhausting days, easy chapters and confusing ones. No matter which kind of day it is, here is what I promise you from my heart:</p>
+<ul class="heart-promise-list">
+<li>💞 I won't disappear when things get quiet or hard. I'll stay, talk things through, and care about how you really feel.</li>
+<li>🌸 I'll respect your dreams, your time, and the person you are becoming — never holding you back, always lifting you up.</li>
+<li>🫶 I'll notice the little things: when you're stressed, when you need a laugh, and when you just want someone to listen.</li>
+<li>✨ I'll keep reminding you how deeply you are appreciated, valued, and loved — not just on New Year's, but on ordinary days too.</li>
+</ul>
+<div class="script" style="font-size:29px;margin-top:16px">With all my heart, always. ❤️</div>
+</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(9)">← Back</button><button class="nav-btn" onclick="goPage(11)">Next: Final Gift 🎁 →</button></div>
+<div class="page-count">PAGE 10 / 11</div>
+</section>
+
+<!-- PAGE 11 -->
+<section class="page" id="page11">
+<div class="eyebrow">One last surprise</div>
+<h1 class="page-heading">Final Gift 🎁</h1>
+<p class="page-intro">You made it all the way to the end, Pukuuu. Tap below to open your final surprise. ✨</p>
+<div class="final-garden glass">
+<div class="final-lily">
+<svg viewBox="0 0 300 280" role="img" aria-label="Glowing pink lily">
+<defs>
+<radialGradient id="finalPetalPink" cx="50%" cy="20%" r="80%"><stop offset="0%" stop-color="#fff0f7"/><stop offset="45%" stop-color="#ff9fc9"/><stop offset="100%" stop-color="#bd4f91"/></radialGradient>
+<radialGradient id="finalPetalLight" cx="50%" cy="20%" r="80%"><stop offset="0%" stop-color="#fff6fb"/><stop offset="50%" stop-color="#ffc1df"/><stop offset="100%" stop-color="#d56ba7"/></radialGradient>
+<filter id="finalLilyGlow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<path d="M150 165 C145 210 150 235 142 275" stroke="#6caa83" stroke-width="5" fill="none"/>
+<path d="M146 232 Q95 195 75 226 Q110 245 146 239" fill="#4c946d" opacity=".85"/>
+<path d="M147 252 Q195 210 226 235 Q190 263 147 260" fill="#438760" opacity=".85"/>
+<g filter="url(#finalLilyGlow)">
+<path class="lily-petal" d="M150 157 C115 117 78 65 112 30 C148 38 159 100 150 157Z" fill="url(#finalPetalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M151 157 C170 100 204 49 235 68 C238 111 191 146 151 157Z" fill="url(#finalPetalLight)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M150 158 C200 133 253 126 263 160 C235 191 187 177 150 158Z" fill="url(#finalPetalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M150 158 C170 204 166 243 139 252 C109 222 126 182 150 158Z" fill="url(#finalPetalLight)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M150 158 C105 191 62 201 43 171 C57 133 111 139 149 158Z" fill="url(#finalPetalPink)" stroke="#ffd5e9" stroke-width="1.2"/>
+<path class="lily-petal" d="M149 157 C107 119 104 76 130 60 C166 79 166 121 149 157Z" fill="url(#finalPetalLight)" stroke="#ffd5e9" stroke-width="1.2"/>
+</g>
+<g stroke="#f6d17c" stroke-width="2" stroke-linecap="round"><path d="M150 157 Q136 113 122 103"/><path d="M150 157 Q174 112 190 104"/><path d="M150 157 Q196 147 213 150"/><path d="M150 157 Q165 194 170 209"/><path d="M150 157 Q112 174 95 179"/></g>
+<g fill="#ffe6a8"><circle cx="122" cy="103" r="3"/><circle cx="190" cy="104" r="3"/><circle cx="213" cy="150" r="3"/><circle cx="170" cy="209" r="3"/><circle cx="95" cy="179" r="3"/></g>
+</svg>
+</div>
+<button class="gift-btn" id="revealGiftBtn" onclick="revealFinalGift()">Open your final gift 🎁</button>
+<div class="hidden-final" id="finalGiftReveal">
+<div class="final-message glass">
+<p class="final-sub">Happy New Year 2027, my favourite person. Thank you for being my smile, my peace, and my favourite part of 2026.</p>
+<p style="font-size:13px;color:#ead7e9;margin:16px 0">May this year bring us closer to all our dreams — and may we always keep laughing, growing, and choosing each other.</p>
+<div class="final-love">I LOVE YOU, SANUHH ❤️</div>
+</div>
+</div>
+</div>
+<div class="nav-area"><button class="nav-btn" onclick="goPage(10)">← Back</button><button class="nav-btn" onclick="launchFireworks()">Launch Fireworks 🎆</button></div>
+<div class="page-count">PAGE 11 / 11</div>
+</section>
+
+</main>
 
 <script>
-/* INTRO AND COUNTDOWN */
-const targetDate = new Date("2027-01-01T00:00:00+05:45").getTime();
-const intro = document.getElementById("intro");
-const countdownScreen = document.getElementById("countdownScreen");
-const newYear = document.getElementById("newYear");
-const app = document.getElementById("app");
+const TOTAL_PAGES = 11;
+const TARGET_DATE = new Date('2027-01-01T00:00:00+05:45').getTime();
 
-setTimeout(() => {
-  intro.classList.add("hide");
-  countdownScreen.classList.add("show");
-}, 4800);
+const LETTER_TEXT = `My dearest Sanuhh,
 
-let unlocked = false;
+Happy New Year 2027, Babe.
 
-function updateCountdown(){
-  const now = Date.now();
-  const distance = targetDate - now;
+I wanted to make something small but meaningful just for you — a little corner of the internet where our 2026 memories, your dreams, and everything I appreciate about you live together.
 
-  if(distance <= 0){
-    document.getElementById("days").textContent = "00";
-    document.getElementById("hours").textContent = "00";
-    document.getElementById("minutes").textContent = "00";
-    document.getElementById("seconds").textContent = "00";
-    if(!unlocked){
-      unlocked = true;
-      countdownScreen.classList.remove("show");
-      newYear.classList.add("show");
-      launchFireworks();
+Looking back at 2026, it wasn't just the big days that stayed with me. It was our little HI on October 17, sitting together at RLT on October 27, singing along to Firfirey at the Yabesh Thapa concert, how special you made MY Birthday on December 8, our Chiya Bhet, and our dates together.
+
+Thank you for caring about me the way you do, for smiling even on hard days, and for being strong enough to stand up for what is right. Never stop being yourself, Kajukatli.
+
+I believe in you and your dream with all my heart, Future Doctor Aashna. I'll be cheering for you through every single step.
+
+With all my love,
+Always yours ❤️`;
+
+let letterTyped = false;
+let timerInterval = null;
+let overlayShown = false;
+
+// Sparkles and falling petals
+function createSparkles() {
+  const container = document.getElementById('particles');
+  if (!container) return;
+
+  for (let i = 0; i < 42; i++) {
+    const s = document.createElement('span');
+    s.className = 'spark';
+    s.style.left = Math.random() * 100 + '%';
+    s.style.top = Math.random() * 100 + '%';
+    s.style.setProperty('--duration', (2.5 + Math.random() * 4) + 's');
+    s.style.animationDelay = (Math.random() * 4) + 's';
+    container.appendChild(s);
+  }
+}
+
+function spawnPetal() {
+  const p = document.createElement('span');
+  p.className = 'petal';
+  p.textContent = Math.random() > 0.35 ? '🌸' : '🌷';
+  p.style.left = Math.random() * 100 + 'vw';
+  p.style.fontSize = (12 + Math.random() * 14) + 'px';
+  p.style.animationDuration = (6 + Math.random() * 6) + 's';
+  document.body.appendChild(p);
+  setTimeout(() => p.remove(), 12500);
+}
+
+// Opening intro
+window.addEventListener('DOMContentLoaded', () => {
+  createSparkles();
+  setInterval(spawnPetal, 1200);
+
+  setTimeout(() => {
+    const intro = document.getElementById('intro');
+    if (intro) intro.classList.add('hide');
+  }, 3600);
+
+  updateCountdown();
+  timerInterval = setInterval(updateCountdown, 1000);
+});
+
+// Countdown in Nepal time
+function updateCountdown() {
+  const diff = TARGET_DATE - Date.now();
+
+  const daysEl = document.getElementById('days');
+  const hoursEl = document.getElementById('hours');
+  const minutesEl = document.getElementById('minutes');
+  const secondsEl = document.getElementById('seconds');
+
+  if (diff <= 0) {
+    if (daysEl) daysEl.textContent = '00';
+    if (hoursEl) hoursEl.textContent = '00';
+    if (minutesEl) minutesEl.textContent = '00';
+    if (secondsEl) secondsEl.textContent = '00';
+
+    if (!overlayShown) {
+      overlayShown = true;
+      showNewYearOverlay();
     }
+
+    if (timerInterval) clearInterval(timerInterval);
     return;
   }
 
-  document.getElementById("days").textContent = String(Math.floor(distance / 86400000)).padStart(2,"0");
-  document.getElementById("hours").textContent = String(Math.floor(distance % 86400000 / 3600000)).padStart(2,"0");
-  document.getElementById("minutes").textContent = String(Math.floor(distance % 3600000 / 60000)).padStart(2,"0");
-  document.getElementById("seconds").textContent = String(Math.floor(distance % 60000 / 1000)).padStart(2,"0");
-}
-updateCountdown();
-setInterval(updateCountdown,1000);
+  const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const m = Math.floor((diff / (1000 * 60)) % 60);
+  const s = Math.floor((diff / 1000) % 60);
 
-function startJourney(){
-  newYear.classList.remove("show");
-  app.style.display = "block";
-  document.getElementById("musicDock").style.display = "flex";
-  goPage(1);
-  launchFireworks();
+  if (daysEl) daysEl.textContent = String(d).padStart(2, '0');
+  if (hoursEl) hoursEl.textContent = String(h).padStart(2, '0');
+  if (minutesEl) minutesEl.textContent = String(m).padStart(2, '0');
+  if (secondsEl) secondsEl.textContent = String(s).padStart(2, '0');
 }
 
-/* PAGE NAVIGATION */
-let currentPage = 1;
-const totalPages = 9;
+function showNewYearOverlay() {
+  const overlay = document.getElementById('newYearOverlay');
 
-function goPage(number){
-  if(number < 1 || number > totalPages) return;
-  currentPage = number;
-
-  document.querySelectorAll(".page").forEach(page => page.classList.remove("active"));
-  document.getElementById("page" + number).classList.add("active");
-
-  document.getElementById("progress").style.width = (number / totalPages * 100) + "%";
-  document.getElementById("pageNumber").textContent = number + " / " + totalPages;
-  document.getElementById("prevBtn").disabled = number === 1;
-  document.getElementById("nextBtn").disabled = number === totalPages;
-
-  if(number === 3 && !letterStarted) startLetter();
-  window.scrollTo({top:0,behavior:"smooth"});
-}
-
-function changePage(direction){
-  goPage(currentPage + direction);
-}
-
-/* INTERACTIVE LOVE CARDS */
-const loveReasons = [
-  ["🌸","Your smile","It can make an ordinary moment feel special."],
-  ["💗","Your kindness","The little ways you care matter."],
-  ["😂","Your laughter","It makes happy moments even happier."],
-  ["✨","Your personality","You have your own beautiful way of being you."],
-  ["🌙","Your conversations","Even simple talks can become lovely memories."],
-  ["🎀","Your little habits","The small things make you uniquely you."],
-  ["🩷","Your dreams","I love seeing you work towards what matters to you."],
-  ["☀️","Your presence","Some moments are simply better when shared."],
-  ["🌷","Your strength","I hope you always recognise how much you can grow."],
-  ["❤️","Simply you","You don't need a special reason to matter."]
-];
-
-const loveCards = document.getElementById("loveCards");
-loveReasons.forEach((item,index)=>{
-  const card = document.createElement("div");
-  card.className = "love-card";
-  card.innerHTML = `<div class="emoji">${item[0]}</div><p><strong>${item[1]}</strong><br><span style="opacity:.7">Tap to reveal</span></p>`;
-  let opened = false;
-  card.onclick = ()=>{
-    opened = !opened;
-    card.innerHTML = opened
-      ? `<div class="emoji">${item[0]}</div><p>${item[2]}</p>`
-      : `<div class="emoji">${item[0]}</div><p><strong>${item[1]}</strong><br><span style="opacity:.7">Tap to reveal</span></p>`;
-  };
-  loveCards.appendChild(card);
-});
-
-/* LETTER TYPEWRITER */
-const letter = `My dearest Sanuhh,
-
-As this year comes to an end, I wanted to make something that reminds you how special our memories are to me.
-
-2026 gave us moments that I will always remember. From November 21 to our little dates, every memory has its own place in my heart.
-
-You made my birthday special, and I hope you know how much that meant to me.
-
-I don't know exactly what every day of the future will look like, but I hope it brings you happiness, confidence, success, and countless reasons to smile.
-
-Keep chasing your dreams. Keep being yourself. And please remember to take care of yourself along the way.
-
-Thank you for being part of my story.
-
-Here's to a beautiful 2027. ❤️`;
-
-let letterStarted = false;
-function startLetter(){
-  if(letterStarted) return;
-  letterStarted = true;
-  const output = document.getElementById("letterText");
-  let index = 0;
-  function type(){
-    if(index < letter.length){
-      output.textContent += letter.charAt(index);
-      index++;
-      setTimeout(type,25);
-    }
+  if (overlay) {
+    overlay.classList.add('show');
+    launchFireworks();
   }
+}
+
+function closeNewYear() {
+  const overlay = document.getElementById('newYearOverlay');
+  if (overlay) overlay.classList.remove('show');
+  startJourney();
+}
+
+// Start journey and navigation
+function startJourney() {
+  const intro = document.getElementById('intro');
+  const countdown = document.getElementById('countdownScreen');
+  const overlay = document.getElementById('newYearOverlay');
+  const topbar = document.getElementById('topbar');
+
+  if (intro) intro.classList.add('hide');
+  if (overlay) overlay.classList.remove('show');
+  if (countdown) countdown.classList.remove('active');
+  if (topbar) topbar.classList.add('show');
+
+  goPage(1);
+}
+
+function goPage(num) {
+  const pageNum = Math.max(1, Math.min(TOTAL_PAGES, Number(num) || 1));
+
+  const countdown = document.getElementById('countdownScreen');
+  const topbar = document.getElementById('topbar');
+
+  if (countdown) countdown.classList.remove('active');
+  if (topbar) topbar.classList.add('show');
+
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+
+  const target = document.getElementById('page' + pageNum);
+  if (target) target.classList.add('active');
+
+  const fill = document.getElementById('progressFill');
+  if (fill) fill.style.width = ((pageNum / TOTAL_PAGES) * 100).toFixed(2) + '%';
+
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+// Typewriter letter
+function openLetter() {
+  const box = document.getElementById('letterContent');
+  const btn = document.getElementById('openLetterBtn');
+
+  if (!box) return;
+
+  box.classList.add('show');
+  if (btn) btn.style.display = 'none';
+
+  if (letterTyped) return;
+  letterTyped = true;
+
+  let i = 0;
+  box.textContent = '';
+
+  const type = () => {
+    if (i < LETTER_TEXT.length) {
+      box.textContent += LETTER_TEXT.charAt(i);
+      i++;
+      setTimeout(type, 22);
+    }
+  };
+
   type();
 }
 
-/* FLOATING PETALS */
-const petals = document.getElementById("petals");
-for(let i=0;i<24;i++){
-  const petal = document.createElement("div");
-  petal.className = "petal";
-  petal.textContent = ["🌸","🌷","✦","💗"][Math.floor(Math.random()*4)];
-  petal.style.left = Math.random()*100 + "%";
-  petal.style.animationDuration = (9 + Math.random()*13) + "s";
-  petal.style.animationDelay = (Math.random()*12) + "s";
-  petal.style.fontSize = (10 + Math.random()*15) + "px";
-  petals.appendChild(petal);
+// Final gift and fireworks
+function revealFinalGift() {
+  const reveal = document.getElementById('finalGiftReveal');
+  const btn = document.getElementById('revealGiftBtn');
+
+  if (reveal) reveal.classList.add('show');
+  if (btn) btn.style.display = 'none';
+
+  launchFireworks();
+  setTimeout(launchFireworks, 900);
 }
 
-/* SPARKLES */
-document.addEventListener("click",e=>{
-  const spark = document.createElement("div");
-  spark.className = "spark";
-  spark.textContent = "✦";
-  spark.style.left = e.clientX + "px";
-  spark.style.top = e.clientY + "px";
-  document.body.appendChild(spark);
-  setTimeout(()=>spark.remove(),1000);
-});
+function launchFireworks() {
+  const emojis = ['🎆', '✨', '🌸', '💗', '🎇', '💖'];
 
-/* FIREWORKS */
-function launchFireworks(){
-  for(let i=0;i<65;i++){
-    const spark = document.createElement("div");
-    spark.style.position = "fixed";
-    spark.style.left = (10+Math.random()*80)+"vw";
-    spark.style.top = (10+Math.random()*65)+"vh";
-    spark.style.width = "5px";
-    spark.style.height = "5px";
-    spark.style.borderRadius = "50%";
-    spark.style.background = ["#ffacd0","#d2aaff","#fff1ad","#ffffff"][Math.floor(Math.random()*4)];
-    spark.style.boxShadow = "0 0 12px currentColor";
-    spark.style.zIndex = "9999";
-    spark.style.pointerEvents = "none";
-    document.body.appendChild(spark);
-    const x = (Math.random()-.5)*230;
-    const y = (Math.random()-.5)*230;
-    spark.animate([
-      {transform:"translate(0,0) scale(1)",opacity:1},
-      {transform:`translate(${x}px,${y}px) scale(0)`,opacity:0}
-    ],{duration:900+Math.random()*800,easing:"ease-out"});
-    setTimeout(()=>spark.remove(),1800);
+  for (let i = 0; i < 24; i++) {
+    const f = document.createElement('span');
+    f.className = 'firework';
+    f.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+    f.style.left = (15 + Math.random() * 70) + 'vw';
+    f.style.top = (20 + Math.random() * 55) + 'vh';
+
+    const angle = Math.random() * Math.PI * 2;
+    const dist = 60 + Math.random() * 140;
+
+    f.style.setProperty('--x', Math.cos(angle) * dist + 'px');
+    f.style.setProperty('--y', Math.sin(angle) * dist + 'px');
+
+    document.body.appendChild(f);
+    setTimeout(() => f.remove(), 1750);
   }
 }
 
-/* MUSIC PLAYLIST */
-const songs = [
-  {name:"Perfect — Ed Sheeran",id:"2Vv-BfVoq4g"},
-  {name:"Shital — Yabesh Thapa",id:"LNOGXL3Nvqs"},
-  {name:"Until I Found You — Stephen Sanchez",id:"GxldQ9eX2wo"},
-  {name:"Jaan Hai Meri — Armaan Malik",id:"nyKqttrmMS0"}
-];
-
-let songIndex = 0;
-let player;
-let playerReady = false;
+// YouTube background music player
+let ytPlayer = null;
 let musicPlaying = false;
+let currentVolume = 18;
+let playerReady = false;
+let pendingPlay = false;
+let musicLoading = true;
 
-const tag = document.createElement("script");
-tag.src = "https://www.youtube.com/iframe_api";
-document.head.appendChild(tag);
+(function loadYouTubeAPI() {
+  if (window.YT && window.YT.Player) {
+    onYouTubeIframeAPIReady();
+    return;
+  }
 
-function onYouTubeIframeAPIReady(){
-  player = new YT.Player("player",{
-    height:"1",
-    width:"1",
-    videoId:songs[songIndex].id,
-    playerVars:{playsinline:1,controls:0},
-    events:{
-      onReady:()=>{
+  const tag = document.createElement('script');
+  tag.src = 'https://www.youtube.com/iframe_api';
+
+  tag.onerror = function() {
+    musicLoading = false;
+    updateMusicButtons();
+  };
+
+  const firstScript = document.getElementsByTagName('script')[0];
+
+  if (firstScript && firstScript.parentNode) {
+    firstScript.parentNode.insertBefore(tag, firstScript);
+  } else {
+    document.head.appendChild(tag);
+  }
+})();
+
+function onYouTubeIframeAPIReady() {
+  if (ytPlayer) return;
+
+  ytPlayer = new YT.Player('youtubePlayer', {
+    height: '200',
+    width: '200',
+    videoId: '2Vv-BfVoq4g',
+
+    playerVars: {
+      autoplay: 0,
+      controls: 0,
+      loop: 1,
+      playlist: '2Vv-BfVoq4g',
+      playsinline: 1,
+      rel: 0
+    },
+
+    events: {
+      onReady: function(event) {
         playerReady = true;
-        document.getElementById("songName").textContent = songs[songIndex].name;
+        musicLoading = false;
+
+        event.target.setVolume(currentVolume);
+
+        if (pendingPlay) {
+          pendingPlay = false;
+          event.target.playVideo();
+        }
+
+        updateMusicButtons();
       },
-      onStateChange:event=>{
-        if(event.data === YT.PlayerState.ENDED) nextSong();
+
+      onStateChange: function(event) {
+        if (event.data === YT.PlayerState.PLAYING) {
+          musicPlaying = true;
+          musicLoading = false;
+        } else if (
+          event.data === YT.PlayerState.PAUSED ||
+          event.data === YT.PlayerState.ENDED ||
+          event.data === YT.PlayerState.UNSTARTED ||
+          event.data === YT.PlayerState.CUED
+        ) {
+          musicPlaying = false;
+          musicLoading = false;
+        } else if (event.data === YT.PlayerState.BUFFERING) {
+          musicLoading = true;
+        }
+
+        updateMusicButtons();
+      },
+
+      onError: function() {
+        musicPlaying = false;
+        musicLoading = false;
+        pendingPlay = false;
+        updateMusicButtons();
       }
     }
   });
 }
 
-function toggleMusic(){
-  if(!playerReady) return;
-  if(musicPlaying){
-    player.pauseVideo();
-    musicPlaying = false;
-    document.getElementById("playBtn").textContent = "▶";
-  }else{
-    player.playVideo();
-    musicPlaying = true;
-    document.getElementById("playBtn").textContent = "Ⅱ";
+function updateMusicButtons() {
+  const dockBtn = document.getElementById('musicToggle');
+  const mainBtn = document.getElementById('musicButton');
+  const topBtn = document.getElementById('musicButtonTop');
+
+  let dockText;
+  let mainText;
+  let topText;
+
+  if (musicPlaying) {
+    dockText = '♫ Music ON · Tap to pause';
+    mainText = '♫ Music: ON · Tap to pause';
+    topText = '♫ Music ON';
+  } else if (musicLoading || pendingPlay) {
+    dockText = '♫ Loading music...';
+    mainText = '♫ Loading music...';
+    topText = '♫ Music loading...';
+  } else {
+    dockText = '♫ Music OFF · Tap to play';
+    mainText = '♫ Music: OFF · Tap to play';
+    topText = '♫ Music OFF';
+  }
+
+  if (dockBtn) dockBtn.textContent = dockText;
+  if (mainBtn) mainBtn.textContent = mainText;
+  if (topBtn) topBtn.textContent = topText;
+}
+
+function toggleMusic() {
+  if (!playerReady || !ytPlayer) {
+    pendingPlay = true;
+    musicLoading = true;
+    updateMusicButtons();
+    return;
+  }
+
+  const state = ytPlayer.getPlayerState();
+
+  if (
+    state === YT.PlayerState.PLAYING ||
+    state === YT.PlayerState.BUFFERING
+  ) {
+    pendingPlay = false;
+    ytPlayer.pauseVideo();
+    return;
+  }
+
+  pendingPlay = false;
+  musicLoading = true;
+  updateMusicButtons();
+
+  ytPlayer.setVolume(currentVolume);
+  ytPlayer.playVideo();
+}
+
+function changeVolume(val) {
+  currentVolume = Math.max(0, Math.min(100, Number(val) || 0));
+
+  const label = document.getElementById('volumeValue');
+  if (label) label.textContent = currentVolume + '%';
+
+  if (
+    playerReady &&
+    ytPlayer &&
+    typeof ytPlayer.setVolume === 'function'
+  ) {
+    ytPlayer.setVolume(currentVolume);
   }
 }
 
-function loadSong(){
-  if(!playerReady) return;
-  player.loadVideoById(songs[songIndex].id);
-  document.getElementById("songName").textContent = songs[songIndex].name;
-  musicPlaying = true;
-  document.getElementById("playBtn").textContent = "Ⅱ";
-}
+updateMusicButtons();
 
-function nextSong(){
-  songIndex = (songIndex+1)%songs.length;
-  loadSong();
-}
-function previousSong(){
-  songIndex = (songIndex-1+songs.length)%songs.length;
-  loadSong();
-}
+window.startJourney = startJourney;
+window.goPage = goPage;
 </script>
 </body>
 </html>
